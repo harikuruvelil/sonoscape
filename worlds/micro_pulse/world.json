@@ -1,0 +1,100 @@
+{
+  "id": "micro_pulse",
+  "name": "Micro Pulse",
+  "description": "Crisp minimal microhouse & rippling dub synth flow at 124 BPM.",
+  "category": "house",
+  "science": "Crisp vocal-free 124 BPM minimal microhouse carrying steady 15.5 Hz beta flow",
+  "kind": "musical",
+  "bpm": 124.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 31,
+  "modulation_depth": 0.58,
+  "focus_modulation": 0.94,
+  "generative": "ignition",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/micro_pulse/stems/micro_bed.m4a",
+      "variants": [
+        "worlds/micro_pulse/stems/micro_bed_b.m4a",
+        "worlds/micro_pulse/stems/micro_bed_c.m4a"
+      ],
+      "variant_gains": [
+        0.9759817,
+        0.9486598
+      ],
+      "loop_frames": 1300645,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -6.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/micro_pulse/stems/micro_clicks.m4a",
+      "variants": [
+        "worlds/micro_pulse/stems/micro_clicks_b.m4a",
+        "worlds/micro_pulse/stems/micro_clicks_c.m4a"
+      ],
+      "variant_gains": [
+        0.6914855,
+        0.72515094
+      ],
+      "loop_frames": 1021935,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -8.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/micro_pulse/stems/micro_sub.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1207742,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -13.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "pink_clarity",
+      "proc_variant_gain": 1.0346032
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.0119592
+    ],
+    [
+      3,
+      1.0055581
+    ],
+    [
+      5,
+      0.9108011
+    ],
+    [
+      7,
+      0.90608263
+    ],
+    [
+      9,
+      1.004769
+    ],
+    [
+      11,
+      0.998484
+    ],
+    [
+      13,
+      0.9055293
+    ]
+  ]
+}

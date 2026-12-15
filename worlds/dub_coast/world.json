@@ -1,0 +1,100 @@
+{
+  "id": "dub_coast",
+  "name": "Coast Dub",
+  "description": "Restrained deep house & glassy microhouse dub groove at 122 BPM.",
+  "category": "house",
+  "science": "Vocal-free 122 BPM deep dub house with glassy microhouse texture and 15.5 Hz focus entrainment",
+  "kind": "musical",
+  "bpm": 122.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 32,
+  "modulation_depth": 0.56,
+  "focus_modulation": 0.92,
+  "generative": "ignition",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/dub_coast/stems/dub_bed.m4a",
+      "variants": [
+        "worlds/dub_coast/stems/dub_bed_b.m4a",
+        "worlds/dub_coast/stems/dub_bed_c.m4a"
+      ],
+      "variant_gains": [
+        0.9647754,
+        0.98195255
+      ],
+      "loop_frames": 1321967,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -6.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/dub_coast/stems/dub_shimmer.m4a",
+      "variants": [
+        "worlds/dub_coast/stems/dub_shimmer_b.m4a",
+        "worlds/dub_coast/stems/dub_shimmer_c.m4a"
+      ],
+      "variant_gains": [
+        0.83229905,
+        0.85775083
+      ],
+      "loop_frames": 1038689,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -8.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/dub_coast/stems/dub_sub.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1227541,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -13.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "pink_clarity",
+      "proc_variant_gain": 1.0346032
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.1018134
+    ],
+    [
+      3,
+      1.0349032
+    ],
+    [
+      5,
+      0.98835856
+    ],
+    [
+      7,
+      0.9392147
+    ],
+    [
+      9,
+      1.0923313
+    ],
+    [
+      11,
+      1.027097
+    ],
+    [
+      13,
+      0.9814781
+    ]
+  ]
+}

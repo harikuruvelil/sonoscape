@@ -1,5 +1,35 @@
 [
   {
+    "id": "dub_coast",
+    "name": "Coast Dub",
+    "description": "Restrained deep house & glassy microhouse dub groove at 122 BPM.",
+    "category": "house",
+    "science": "Vocal-free 122 BPM deep dub house with glassy microhouse texture and 15.5 Hz focus entrainment",
+    "kind": "musical",
+    "bpm": 122.0,
+    "worldFile": "worlds/dub_coast/world.json"
+  },
+  {
+    "id": "velvet_house",
+    "name": "Velvet House",
+    "description": "Warm jazz-inflected Rhodes & Juno deep house study groove at 120 BPM.",
+    "category": "house",
+    "science": "Warm vocal-free 120 BPM Rhodes deep house engineered for relaxed long-form study sessions",
+    "kind": "musical",
+    "bpm": 120.0,
+    "worldFile": "worlds/velvet_house/world.json"
+  },
+  {
+    "id": "micro_pulse",
+    "name": "Micro Pulse",
+    "description": "Crisp minimal microhouse & rippling dub synth flow at 124 BPM.",
+    "category": "house",
+    "science": "Crisp vocal-free 124 BPM minimal microhouse carrying steady 15.5 Hz beta flow",
+    "kind": "musical",
+    "bpm": 124.0,
+    "worldFile": "worlds/micro_pulse/world.json"
+  },
+  {
     "id": "warm_synth",
     "name": "Warm Synth",
     "description": "Evolving Juno & Prophet analog chords with a warm rolling synth pulse.",

@@ -1,0 +1,100 @@
+{
+  "id": "velvet_house",
+  "name": "Velvet House",
+  "description": "Warm jazz-inflected Rhodes & Juno deep house study groove at 120 BPM.",
+  "category": "house",
+  "science": "Warm vocal-free 120 BPM Rhodes deep house engineered for relaxed long-form study sessions",
+  "kind": "musical",
+  "bpm": 120.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 32,
+  "modulation_depth": 0.54,
+  "focus_modulation": 0.9,
+  "generative": "study",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/velvet_house/stems/velvet_bed.m4a",
+      "variants": [
+        "worlds/velvet_house/stems/velvet_bed_b.m4a",
+        "worlds/velvet_house/stems/velvet_bed_c.m4a"
+      ],
+      "variant_gains": [
+        0.88165617,
+        0.805126
+      ],
+      "loop_frames": 1344000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -6.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/velvet_house/stems/velvet_chords.m4a",
+      "variants": [
+        "worlds/velvet_house/stems/velvet_chords_b.m4a",
+        "worlds/velvet_house/stems/velvet_chords_c.m4a"
+      ],
+      "variant_gains": [
+        0.97766083,
+        0.8549142
+      ],
+      "loop_frames": 1056000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -8.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/velvet_house/stems/velvet_sub.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1248000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -12.5,
+      "looping": true,
+      "energy": 1,
+      "procedural": "vinyl_air",
+      "proc_variant_gain": 1.0002062
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.1147507
+    ],
+    [
+      3,
+      1.0455649
+    ],
+    [
+      5,
+      0.99174035
+    ],
+    [
+      7,
+      0.9420738
+    ],
+    [
+      9,
+      1.103818
+    ],
+    [
+      11,
+      1.0366468
+    ],
+    [
+      13,
+      0.98419076
+    ]
+  ]
+}
