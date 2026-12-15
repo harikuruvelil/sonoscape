@@ -1,14 +1,14 @@
 {
   "id": "midnight_study",
   "name": "Midnight Study",
-  "description": "Warm felt Fender Rhodes chords with silky jazz brushes.",
+  "description": "Unhurried felt Fender Rhodes in a quiet late-night room.",
   "category": "focus",
-  "science": "80 BPM felt Rhodes and room tone; Study mode pulls melody back -16 dB and adds speech-band masking",
+  "science": "Soft evolving felt Rhodes & room tone; Study mode keeps reading crystal clear at 11.2 Hz alpha",
   "kind": "musical",
   "bpm": 80.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 48,
-  "modulation_depth": 0.5,
+  "phrase_seconds": 34,
+  "modulation_depth": 0.55,
   "focus_modulation": 0.9,
   "generative": "study",
   "ear_rest_bed": false,
@@ -20,108 +20,105 @@
       "energy": 1,
       "url": "worlds/midnight_study/stems/rhodes_bed.m4a",
       "variants": [
-        "worlds/midnight_study/stems/rhodes_bed_b.m4a"
+        "worlds/midnight_study/stems/rhodes_bed_b.m4a",
+        "worlds/midnight_study/stems/rhodes_bed_c.m4a"
       ],
       "variant_gains": [
-        1.1187156
+        0.96706086,
+        1.1166463
       ],
-      "loop_frames": 864000,
-      "preroll_frames": 4800
-    },
-    {
-      "role": "ambience",
-      "gain_db": -7.5,
-      "looping": true,
-      "energy": 2,
-      "url": "worlds/midnight_study/stems/warm_bass.m4a",
-      "variants": [],
-      "variant_gains": [],
-      "loop_frames": 864000,
-      "preroll_frames": 4800
-    },
-    {
-      "role": "pulse",
-      "gain_db": -4.0,
-      "looping": true,
-      "energy": 1,
-      "url": "worlds/midnight_study/stems/brush_pulse.m4a",
-      "variants": [
-        "worlds/midnight_study/stems/brush_pulse_b.m4a"
-      ],
-      "variant_gains": [
-        0.85572165
-      ],
-      "loop_frames": 576000,
+      "loop_frames": 1440000,
       "preroll_frames": 4800
     },
     {
       "role": "texture",
-      "gain_db": -9.0,
+      "gain_db": -8.0,
       "looping": true,
       "energy": 1,
       "procedural": "study_room",
-      "proc_variant_gain": 1.0339983
+      "proc_variant_gain": 0.9767508
     },
     {
-      "role": "melody",
+      "role": "ambience",
+      "gain_db": -8.5,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/midnight_study/stems/warm_bass.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1296000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -8.0,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/midnight_study/stems/brush_pulse.m4a",
+      "variants": [
+        "worlds/midnight_study/stems/brush_pulse_b.m4a",
+        "worlds/midnight_study/stems/brush_pulse_c.m4a"
+      ],
+      "variant_gains": [
+        0.96528524,
+        0.96466017
+      ],
+      "loop_frames": 1152000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
       "gain_db": -10.5,
       "looping": true,
       "energy": 2,
-      "url": "worlds/midnight_study/stems/muted_harmonics.m4a",
-      "variants": [
-        "worlds/midnight_study/stems/muted_harmonics_b.m4a"
-      ],
-      "variant_gains": [
-        0.9920008
-      ],
-      "loop_frames": 864000,
-      "preroll_frames": 4800
+      "procedural": "pink_clarity",
+      "proc_variant_gain": 1.0383347
     }
   ],
   "scene_gains": [
     [
       1,
-      0.87168086
+      1.1203812
     ],
     [
       3,
-      0.79310346
+      1.097454
     ],
     [
       5,
-      0.69121057
+      1.006649
     ],
     [
       7,
-      0.6499955
+      0.98264694
     ],
     [
       9,
-      0.8569658
+      1.0986928
     ],
     [
       11,
-      0.78188276
+      1.07257
     ],
     [
       13,
-      0.68391067
+      0.9873872
     ],
     [
       17,
-      0.854777
+      1.112131
     ],
     [
       19,
-      0.78030944
+      1.0804437
     ],
     [
       21,
-      0.6827007
+      0.99347144
     ],
     [
       25,
-      0.8408837
+      1.0863323
     ]
   ]
 }

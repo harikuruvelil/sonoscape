@@ -1,14 +1,14 @@
 {
   "id": "calm_horizon",
   "name": "Quiet Horizon",
-  "description": "Warm bowed cello and slow coastal swells to breathe with.",
+  "description": "Long bowed chamber cello over slow coastal swells.",
   "category": "ease_in",
-  "science": "Slow 10-second breathing swell (4s in, 6s out) layered with bowed chamber cello and biophilic surf",
+  "science": "Long unhurried chamber cello chapters layered with 0.1 Hz cardiac-coherence surf",
   "kind": "textural",
   "bpm": 0.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 60,
-  "modulation_depth": 0.46,
+  "phrase_seconds": 34,
+  "modulation_depth": 0.48,
   "focus_modulation": 0.65,
   "generative": "horizon",
   "ear_rest_bed": false,
@@ -28,12 +28,14 @@
       "energy": 1,
       "url": "worlds/calm_horizon/stems/stillness_drone.m4a",
       "variants": [
-        "worlds/calm_horizon/stems/stillness_drone_b.m4a"
+        "worlds/calm_horizon/stems/stillness_drone_b.m4a",
+        "worlds/calm_horizon/stems/stillness_drone_c.m4a"
       ],
       "variant_gains": [
-        1.0079076
+        0.89747053,
+        1.0548191
       ],
-      "loop_frames": 480000,
+      "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
@@ -46,7 +48,7 @@
     },
     {
       "role": "melody",
-      "gain_db": -9.0,
+      "gain_db": -10.5,
       "looping": true,
       "energy": 2,
       "url": "worlds/calm_horizon/stems/warm_bowls.m4a",
@@ -54,14 +56,14 @@
         "worlds/calm_horizon/stems/warm_bowls_b.m4a"
       ],
       "variant_gains": [
-        1.035993
+        0.925056
       ],
-      "loop_frames": 1152000,
+      "loop_frames": 1488000,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -8.0,
+      "gain_db": -8.5,
       "looping": true,
       "energy": 1,
       "procedural": "steady_air",
@@ -75,7 +77,7 @@
     ],
     [
       3,
-      0.7076556
+      0.7735595
     ],
     [
       5,
@@ -83,35 +85,35 @@
     ],
     [
       7,
-      0.7000919
+      0.764027
     ],
     [
       9,
-      1.3040985
+      1.3952048
     ],
     [
       11,
-      0.69501716
+      0.7679244
     ],
     [
       13,
-      1.257605
+      1.3398781
     ],
     [
       17,
-      1.3571876
+      1.363675
     ],
     [
       19,
-      0.6996443
+      0.7638391
     ],
     [
       21,
-      1.3046722
+      1.3104331
     ],
     [
       25,
-      1.2540429
+      1.3409332
     ]
   ]
 }

@@ -1,14 +1,14 @@
 {
   "id": "warm_synth",
   "name": "Warm Synth",
-  "description": "Lush vintage analog synth pads over a hypnotic driving pulse.",
+  "description": "Slowly evolving vintage analog pads with gentle hypnotic depth.",
   "category": "focus",
-  "science": "Non-lyrical analog pads and hypnotic muted pulse locked into 15\u201316 Hz beta phase-locking",
+  "science": "Multi-chapter non-repeating analog harmonic flow carrying 15.5 Hz beta phase-locking",
   "kind": "musical",
   "bpm": 70.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 55,
-  "modulation_depth": 0.55,
+  "phrase_seconds": 32,
+  "modulation_depth": 0.58,
   "focus_modulation": 0.95,
   "generative": "analog",
   "ear_rest_bed": false,
@@ -20,34 +20,59 @@
       "energy": 1,
       "url": "worlds/warm_synth/stems/pad.m4a",
       "variants": [
-        "worlds/warm_synth/stems/pad_b.m4a"
+        "worlds/warm_synth/stems/pad_b.m4a",
+        "worlds/warm_synth/stems/pad_c.m4a"
       ],
       "variant_gains": [
-        0.98625165
+        0.9772946,
+        0.9873605
       ],
-      "loop_frames": 987429,
+      "loop_frames": 1481143,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -6.5,
+      "gain_db": -5.5,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/warm_synth/stems/shimmer_pulse.m4a",
+      "variants": [
+        "worlds/warm_synth/stems/shimmer_pulse_b.m4a",
+        "worlds/warm_synth/stems/shimmer_pulse_c.m4a"
+      ],
+      "variant_gains": [
+        1.0187167,
+        0.98527324
+      ],
+      "loop_frames": 1152000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -9.5,
       "looping": true,
       "energy": 2,
       "url": "worlds/warm_synth/stems/sine_pulse.m4a",
-      "variants": [],
-      "variant_gains": [],
-      "loop_frames": 1316571,
+      "variants": [
+        "worlds/warm_synth/stems/sine_pulse_b.m4a",
+        "worlds/warm_synth/stems/sine_pulse_c.m4a"
+      ],
+      "variant_gains": [
+        0.99729717,
+        0.9976255
+      ],
+      "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
       "role": "melody",
-      "gain_db": -10.0,
+      "gain_db": -11.5,
       "looping": true,
       "energy": 2,
       "url": "worlds/warm_synth/stems/pentatonic.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1316571,
+      "loop_frames": 1810286,
       "preroll_frames": 4800
     },
     {
@@ -56,68 +81,53 @@
       "looping": true,
       "energy": 1,
       "procedural": "vinyl_air",
-      "proc_variant_gain": 1.0002062
-    },
-    {
-      "role": "pulse",
-      "gain_db": -2.4,
-      "looping": true,
-      "energy": 1,
-      "url": "worlds/warm_synth/stems/shimmer_pulse.m4a",
-      "variants": [
-        "worlds/warm_synth/stems/shimmer_pulse_b.m4a"
-      ],
-      "variant_gains": [
-        0.9723814
-      ],
-      "loop_frames": 658286,
-      "preroll_frames": 4800
+      "proc_variant_gain": 1.0197046
     }
   ],
   "scene_gains": [
     [
       1,
-      0.6745642
+      0.8120007
     ],
     [
       3,
-      0.6273341
+      0.69113106
     ],
     [
       5,
-      0.6658561
+      0.7668823
     ],
     [
       7,
-      0.62058353
+      0.66250277
     ],
     [
       9,
-      0.67095596
+      0.80528516
     ],
     [
       11,
-      0.6245434
+      0.6888397
     ],
     [
       13,
-      0.6624773
+      0.76096576
     ],
     [
       17,
-      0.6009318
+      0.8061482
     ],
     [
       19,
-      0.5667026
+      0.6875166
     ],
     [
       21,
-      0.5948546
+      0.7619131
     ],
     [
       25,
-      0.5983711
+      0.79960734
     ]
   ]
 }

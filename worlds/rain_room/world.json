@@ -1,13 +1,13 @@
 {
   "id": "rain_room",
   "name": "Rain Room",
-  "description": "Authentic steady rain tapping on the window of a quiet room.",
+  "description": "Non-repeating steady rain tapping on a quiet windowpane.",
   "category": "focus",
-  "science": "Non-repeating broadband rain curtain paired with acoustic indoor window droplets for speech masking",
+  "science": "Infinite procedural rain curtain paired with non-periodic window droplets for speech masking",
   "kind": "textural",
   "bpm": 0.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 64,
+  "phrase_seconds": 37,
   "modulation_depth": 0.5,
   "focus_modulation": 0.72,
   "generative": "rain",
@@ -23,17 +23,19 @@
     },
     {
       "role": "texture",
-      "gain_db": -4.2,
+      "gain_db": -4.6,
       "looping": true,
       "energy": 1,
       "url": "worlds/rain_room/stems/droplets.m4a",
       "variants": [
-        "worlds/rain_room/stems/droplets_b.m4a"
+        "worlds/rain_room/stems/droplets_b.m4a",
+        "worlds/rain_room/stems/droplets_c.m4a"
       ],
       "variant_gains": [
-        0.5092416
+        0.9181675,
+        0.80151594
       ],
-      "loop_frames": 720000,
+      "loop_frames": 1104000,
       "preroll_frames": 4800
     },
     {
@@ -68,7 +70,7 @@
     ],
     [
       3,
-      1.6883763
+      1.6898856
     ],
     [
       5,
@@ -76,7 +78,7 @@
     ],
     [
       7,
-      1.6228185
+      1.6234674
     ],
     [
       9,
@@ -84,7 +86,7 @@
     ],
     [
       11,
-      1.6520653
+      1.6554956
     ],
     [
       13,
@@ -96,7 +98,7 @@
     ],
     [
       19,
-      1.6136749
+      1.6136904
     ],
     [
       21,

@@ -1,14 +1,14 @@
 {
   "id": "deep_brown",
   "name": "Deep Brown Focus",
-  "description": "Deep, velvety noise with warm harmonic cloud that masks nearby voices.",
+  "description": "Infinite velvety brown noise cocoon with warm overtone cloud.",
   "category": "focus",
-  "science": "Non-repeating velvet brown-pink cocoon tuned so >60% energy rides inside the 14\u201316 Hz beta band",
+  "science": "Zero-repetition velvet brown-pink cocoon tuned for speech masking and cortical focus",
   "kind": "textural",
   "bpm": 0.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 60,
-  "modulation_depth": 0.45,
+  "phrase_seconds": 31,
+  "modulation_depth": 0.46,
   "focus_modulation": 0.68,
   "generative": "brown",
   "ear_rest_bed": false,
@@ -39,17 +39,19 @@
     },
     {
       "role": "pulse",
-      "gain_db": -5.0,
+      "gain_db": -5.8,
       "looping": true,
       "energy": 1,
       "url": "worlds/deep_brown/stems/neural_shimmer.m4a",
       "variants": [
-        "worlds/deep_brown/stems/neural_shimmer_b.m4a"
+        "worlds/deep_brown/stems/neural_shimmer_b.m4a",
+        "worlds/deep_brown/stems/neural_shimmer_c.m4a"
       ],
       "variant_gains": [
-        1.1032685
+        1.1084901,
+        0.99674046
       ],
-      "loop_frames": 480000,
+      "loop_frames": 1008000,
       "preroll_frames": 4800
     },
     {
@@ -80,15 +82,15 @@
     ],
     [
       9,
-      0.93099904
+      1.0206752
     ],
     [
       11,
-      0.9244167
+      1.011265
     ],
     [
       13,
-      0.9081764
+      0.99352837
     ],
     [
       17,
@@ -104,7 +106,7 @@
     ],
     [
       25,
-      0.9139807
+      0.9963476
     ]
   ]
 }

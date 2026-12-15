@@ -92,6 +92,14 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
           this.port.postMessage({ type: 'world_loaded', reqId, worldKey, worldId });
           break;
         }
+        case 'unload_world': {
+          const id = this.worlds.get(msg.worldKey);
+          if (id) {
+            this.wasm.world_unload(id);
+            this.worlds.delete(msg.worldKey);
+          }
+          break;
+        }
         case 'init_engine': {
           const workId = this.worlds.get(msg.workKey);
           const breakId = this.worlds.get(msg.breakKey);

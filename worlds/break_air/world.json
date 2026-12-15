@@ -1,13 +1,13 @@
 {
   "id": "break_air",
   "name": "Break Air",
-  "description": "Sunlit meadow air, distant woodland birds and warm singing bowls.",
+  "description": "Sunlit meadow air, distant woodland birds and warm bowls.",
   "category": "break",
-  "science": "Attention Restoration Theory soft-fascination nature cues for Default Mode Network recovery",
+  "science": "Unmodulated soft-fascination meadow soundscape for restorative recovery breaks",
   "kind": "break",
   "bpm": 0.0,
   "target_lufs": -25.0,
-  "phrase_seconds": 60,
+  "phrase_seconds": 41,
   "modulation_depth": 0.38,
   "focus_modulation": 0.0,
   "generative": "meadow",
@@ -23,22 +23,24 @@
     },
     {
       "role": "texture",
-      "gain_db": -8.8,
+      "gain_db": -9.2,
       "looping": true,
       "energy": 1,
       "url": "worlds/break_air/stems/bird_calls.m4a",
       "variants": [
-        "worlds/break_air/stems/bird_calls_b.m4a"
+        "worlds/break_air/stems/bird_calls_b.m4a",
+        "worlds/break_air/stems/bird_calls_c.m4a"
       ],
       "variant_gains": [
-        0.5257959
+        1.172127,
+        1.2281508
       ],
-      "loop_frames": 960000,
+      "loop_frames": 1392000,
       "preroll_frames": 4800
     },
     {
       "role": "melody",
-      "gain_db": -10.0,
+      "gain_db": -10.5,
       "looping": true,
       "energy": 1,
       "url": "worlds/break_air/stems/bells.m4a",
@@ -46,9 +48,9 @@
         "worlds/break_air/stems/bells_b.m4a"
       ],
       "variant_gains": [
-        1.1401694
+        0.9940423
       ],
-      "loop_frames": 1152000,
+      "loop_frames": 1488000,
       "preroll_frames": 4800
     },
     {
@@ -67,15 +69,15 @@
     ],
     [
       3,
-      1.5874603
+      1.5912851
     ],
     [
       5,
-      1.4461857
+      1.4644454
     ],
     [
       7,
-      1.4421737
+      1.4619673
     ],
     [
       9,
@@ -83,11 +85,11 @@
     ],
     [
       11,
-      1.5621219
+      1.5649146
     ],
     [
       13,
-      1.4266523
+      1.4436255
     ]
   ]
 }
