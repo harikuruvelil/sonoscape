@@ -1,0 +1,98 @@
+{
+  "id": "cedar_guitar",
+  "name": "Cedar Guitar",
+  "description": "Warm fingerpicked nylon acoustic guitar arpeggios in G major 9.",
+  "category": "ease_in",
+  "science": "Organic fingerpicked wooden guitar resonance supporting warm, unforced creative flow",
+  "kind": "musical",
+  "bpm": 78.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 31,
+  "modulation_depth": 0.54,
+  "focus_modulation": 0.9,
+  "generative": "analog",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/cedar_guitar/stems/nylon_bed.m4a",
+      "variants": [
+        "worlds/cedar_guitar/stems/nylon_bed_b.m4a",
+        "worlds/cedar_guitar/stems/nylon_bed_c.m4a"
+      ],
+      "variant_gains": [
+        1.1408874,
+        1.1287385
+      ],
+      "loop_frames": 738462,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -6.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/cedar_guitar/stems/guitar_echo.m4a",
+      "variants": [
+        "worlds/cedar_guitar/stems/guitar_echo_b.m4a"
+      ],
+      "variant_gains": [
+        1.0835638
+      ],
+      "loop_frames": 886154,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -7.4,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/cedar_guitar/stems/cedar_low.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1033846,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -11.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "study_room",
+      "proc_variant_gain": 1.0339983
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      0.8032381
+    ],
+    [
+      3,
+      0.7288574
+    ],
+    [
+      5,
+      0.7396193
+    ],
+    [
+      7,
+      0.68173486
+    ],
+    [
+      9,
+      0.7972558
+    ],
+    [
+      11,
+      0.7243646
+    ],
+    [
+      13,
+      0.7350224
+    ]
+  ]
+}

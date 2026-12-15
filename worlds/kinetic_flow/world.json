@@ -1,0 +1,98 @@
+{
+  "id": "kinetic_flow",
+  "name": "Kinetic Flow",
+  "description": "Minimal deep focus electronica with rolling analog pulse at 112 BPM.",
+  "category": "focus",
+  "science": "High-drive minimal electronica carrying crisp 15.5 Hz beta entrainment for analytical sprints",
+  "kind": "musical",
+  "bpm": 112.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 30,
+  "modulation_depth": 0.58,
+  "focus_modulation": 0.96,
+  "generative": "ignition",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/kinetic_flow/stems/flow_bed.m4a",
+      "variants": [
+        "worlds/kinetic_flow/stems/flow_bed_b.m4a",
+        "worlds/kinetic_flow/stems/flow_bed_c.m4a"
+      ],
+      "variant_gains": [
+        1.1763543,
+        1.1376511
+      ],
+      "loop_frames": 822857,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -5.5,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/kinetic_flow/stems/flow_pulse.m4a",
+      "variants": [
+        "worlds/kinetic_flow/stems/flow_pulse_b.m4a"
+      ],
+      "variant_gains": [
+        1.1954327
+      ],
+      "loop_frames": 720000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -7.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/kinetic_flow/stems/flow_sub.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 925714,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -12.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "pink_clarity",
+      "proc_variant_gain": 1.0346032
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.3213116
+    ],
+    [
+      3,
+      1.2184209
+    ],
+    [
+      5,
+      1.0793682
+    ],
+    [
+      7,
+      1.0241739
+    ],
+    [
+      9,
+      1.3024834
+    ],
+    [
+      11,
+      1.2037486
+    ],
+    [
+      13,
+      1.0689933
+    ]
+  ]
+}

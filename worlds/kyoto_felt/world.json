@@ -1,0 +1,98 @@
+{
+  "id": "kyoto_felt",
+  "name": "Kyoto Felt",
+  "description": "Close-mic felt upright piano and soft warm chamber strings.",
+  "category": "focus",
+  "science": "Intimate neo-classical felt piano articulation tuned for calm deep reading and writing",
+  "kind": "musical",
+  "bpm": 72.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 33,
+  "modulation_depth": 0.52,
+  "focus_modulation": 0.88,
+  "generative": "study",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/kyoto_felt/stems/felt_piano.m4a",
+      "variants": [
+        "worlds/kyoto_felt/stems/felt_piano_b.m4a",
+        "worlds/kyoto_felt/stems/felt_piano_c.m4a"
+      ],
+      "variant_gains": [
+        0.914576,
+        0.9286301
+      ],
+      "loop_frames": 800000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -6.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/kyoto_felt/stems/chamber_swell.m4a",
+      "variants": [
+        "worlds/kyoto_felt/stems/chamber_swell_b.m4a"
+      ],
+      "variant_gains": [
+        1.1109381
+      ],
+      "loop_frames": 960000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -7.5,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/kyoto_felt/stems/felt_ground.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1120000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -11.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "study_room",
+      "proc_variant_gain": 1.0339983
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.0308573
+    ],
+    [
+      3,
+      0.93005276
+    ],
+    [
+      5,
+      0.9031243
+    ],
+    [
+      7,
+      0.8311818
+    ],
+    [
+      9,
+      1.016793
+    ],
+    [
+      11,
+      0.9195561
+    ],
+    [
+      13,
+      0.8936222
+    ]
+  ]
+}

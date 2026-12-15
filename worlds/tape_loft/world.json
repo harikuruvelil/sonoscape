@@ -1,0 +1,98 @@
+{
+  "id": "tape_loft",
+  "name": "Tape Loft",
+  "description": "Warm lo-fi Rhodes, muted jazz guitar chords, and soft tape groove.",
+  "category": "focus",
+  "science": "Warm tape-saturated jazz-ambient voicings with steady pocket groove for relaxed concentration",
+  "kind": "musical",
+  "bpm": 76.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 31,
+  "modulation_depth": 0.54,
+  "focus_modulation": 0.92,
+  "generative": "study",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/tape_loft/stems/loft_bed.m4a",
+      "variants": [
+        "worlds/tape_loft/stems/loft_bed_b.m4a",
+        "worlds/tape_loft/stems/loft_bed_c.m4a"
+      ],
+      "variant_gains": [
+        1.2168788,
+        0.988654
+      ],
+      "loop_frames": 757895,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -5.8,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/tape_loft/stems/loft_pocket.m4a",
+      "variants": [
+        "worlds/tape_loft/stems/loft_pocket_b.m4a"
+      ],
+      "variant_gains": [
+        1.1270142
+      ],
+      "loop_frames": 909474,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -7.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/tape_loft/stems/loft_bass.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1061053,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -11.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "vinyl_air",
+      "proc_variant_gain": 1.0002062
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.1110674
+    ],
+    [
+      3,
+      1.0340947
+    ],
+    [
+      5,
+      0.9498185
+    ],
+    [
+      7,
+      0.90386605
+    ],
+    [
+      9,
+      1.0956911
+    ],
+    [
+      11,
+      1.0213597
+    ],
+    [
+      13,
+      0.9400254
+    ]
+  ]
+}

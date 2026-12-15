@@ -1,0 +1,115 @@
+{
+  "id": "ember_cabin",
+  "name": "Ember Cabin",
+  "description": "Cozy crackling hearth fire with warm timber cabin air.",
+  "category": "focus",
+  "science": "Non-periodic crackling wood hearth layered over warm cabin air for comforting acoustic masking",
+  "kind": "textural",
+  "bpm": 0.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 31,
+  "modulation_depth": 0.46,
+  "focus_modulation": 0.72,
+  "generative": "brown",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": -1.5,
+      "looping": true,
+      "energy": 1,
+      "procedural": "velvet_brown",
+      "proc_variant_gain": 1.0305398
+    },
+    {
+      "role": "pulse",
+      "gain_db": -1.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/ember_cabin/stems/hearth_fire.m4a",
+      "variants": [
+        "worlds/ember_cabin/stems/hearth_fire_b.m4a",
+        "worlds/ember_cabin/stems/hearth_fire_c.m4a"
+      ],
+      "variant_gains": [
+        0.93650466,
+        0.80788404
+      ],
+      "loop_frames": 1104000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -8.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "study_room",
+      "proc_variant_gain": 1.0196266
+    },
+    {
+      "role": "ambience",
+      "gain_db": -9.5,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/ember_cabin/stems/hearth_glow.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1392000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -9.0,
+      "looping": true,
+      "energy": 2,
+      "procedural": "pink_mask",
+      "proc_variant_gain": 1.0141163
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.8096898
+    ],
+    [
+      3,
+      1.793309
+    ],
+    [
+      5,
+      1.6762556
+    ],
+    [
+      7,
+      1.6641945
+    ],
+    [
+      9,
+      1.5038955
+    ],
+    [
+      11,
+      1.502418
+    ],
+    [
+      13,
+      1.4254855
+    ],
+    [
+      17,
+      1.7178365
+    ],
+    [
+      19,
+      1.7008005
+    ],
+    [
+      21,
+      1.6027864
+    ],
+    [
+      25,
+      1.4484737
+    ]
+  ]
+}

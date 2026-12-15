@@ -1,0 +1,98 @@
+{
+  "id": "orbital_glass",
+  "name": "Orbital Glass",
+  "description": "Spacious ambient synth chords with luminous glass harp cascades.",
+  "category": "focus",
+  "science": "Wide shimmering A-Lydian harmonic cascades crafted for creative ideation and deep thinking",
+  "kind": "musical",
+  "bpm": 68.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 35,
+  "modulation_depth": 0.52,
+  "focus_modulation": 0.88,
+  "generative": "horizon",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/orbital_glass/stems/orbital_pad.m4a",
+      "variants": [
+        "worlds/orbital_glass/stems/orbital_pad_b.m4a",
+        "worlds/orbital_glass/stems/orbital_pad_c.m4a"
+      ],
+      "variant_gains": [
+        0.9468094,
+        0.9626885
+      ],
+      "loop_frames": 677647,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -5.6,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/orbital_glass/stems/glass_shimmer.m4a",
+      "variants": [
+        "worlds/orbital_glass/stems/glass_shimmer_b.m4a"
+      ],
+      "variant_gains": [
+        0.80692714
+      ],
+      "loop_frames": 847059,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -7.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/orbital_glass/stems/orbital_sub.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1185882,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -11.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "steady_air",
+      "proc_variant_gain": 1.0318822
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      0.88980484
+    ],
+    [
+      3,
+      0.8333358
+    ],
+    [
+      5,
+      0.8027419
+    ],
+    [
+      7,
+      0.76041716
+    ],
+    [
+      9,
+      0.8813246
+    ],
+    [
+      11,
+      0.82657194
+    ],
+    [
+      13,
+      0.79670554
+    ]
+  ]
+}

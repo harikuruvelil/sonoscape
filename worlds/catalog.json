@@ -10,6 +10,26 @@
     "worldFile": "worlds/warm_synth/world.json"
   },
   {
+    "id": "kinetic_flow",
+    "name": "Kinetic Flow",
+    "description": "Minimal deep focus electronica with rolling analog pulse at 112 BPM.",
+    "category": "focus",
+    "science": "High-drive minimal electronica carrying crisp 15.5 Hz beta entrainment for analytical sprints",
+    "kind": "musical",
+    "bpm": 112.0,
+    "worldFile": "worlds/kinetic_flow/world.json"
+  },
+  {
+    "id": "orbital_glass",
+    "name": "Orbital Glass",
+    "description": "Spacious ambient synth chords with luminous glass harp cascades.",
+    "category": "focus",
+    "science": "Wide shimmering A-Lydian harmonic cascades crafted for creative ideation and deep thinking",
+    "kind": "musical",
+    "bpm": 68.0,
+    "worldFile": "worlds/orbital_glass/world.json"
+  },
+  {
     "id": "midnight_study",
     "name": "Midnight Study",
     "description": "Intimate felt Fender Rhodes & soft jazz-ambient chords in a late-night room.",
@@ -18,6 +38,56 @@
     "kind": "musical",
     "bpm": 80.0,
     "worldFile": "worlds/midnight_study/world.json"
+  },
+  {
+    "id": "tape_loft",
+    "name": "Tape Loft",
+    "description": "Warm lo-fi Rhodes, muted jazz guitar chords, and soft tape groove.",
+    "category": "focus",
+    "science": "Warm tape-saturated jazz-ambient voicings with steady pocket groove for relaxed concentration",
+    "kind": "musical",
+    "bpm": 76.0,
+    "worldFile": "worlds/tape_loft/world.json"
+  },
+  {
+    "id": "kyoto_felt",
+    "name": "Kyoto Felt",
+    "description": "Close-mic felt upright piano and soft warm chamber strings.",
+    "category": "focus",
+    "science": "Intimate neo-classical felt piano articulation tuned for calm deep reading and writing",
+    "kind": "musical",
+    "bpm": 72.0,
+    "worldFile": "worlds/kyoto_felt/world.json"
+  },
+  {
+    "id": "ignition_pulse",
+    "name": "Ignition Ramp",
+    "description": "Articulate felt-mallet marimba & vibraphone polyrhythms for uplifting flow.",
+    "category": "ease_in",
+    "science": "Evolving wooden harmonic wash with gentle felt-mallet shimmer and alpha-to-beta ramp",
+    "kind": "musical",
+    "bpm": 80.0,
+    "worldFile": "worlds/ignition_pulse/world.json"
+  },
+  {
+    "id": "cedar_guitar",
+    "name": "Cedar Guitar",
+    "description": "Warm fingerpicked nylon acoustic guitar arpeggios in G major 9.",
+    "category": "ease_in",
+    "science": "Organic fingerpicked wooden guitar resonance supporting warm, unforced creative flow",
+    "kind": "musical",
+    "bpm": 78.0,
+    "worldFile": "worlds/cedar_guitar/world.json"
+  },
+  {
+    "id": "calm_horizon",
+    "name": "Quiet Horizon",
+    "description": "Long bowed chamber cello over slow coastal swells.",
+    "category": "ease_in",
+    "science": "Long unhurried chamber cello chapters layered with 0.1 Hz cardiac-coherence surf",
+    "kind": "textural",
+    "bpm": 0.0,
+    "worldFile": "worlds/calm_horizon/world.json"
   },
   {
     "id": "rain_room",
@@ -40,24 +110,14 @@
     "worldFile": "worlds/deep_brown/world.json"
   },
   {
-    "id": "ignition_pulse",
-    "name": "Ignition Ramp",
-    "description": "Articulate felt-mallet marimba & vibraphone polyrhythms for uplifting flow.",
-    "category": "ease_in",
-    "science": "Evolving wooden harmonic wash with gentle felt-mallet shimmer and alpha-to-beta ramp",
-    "kind": "musical",
-    "bpm": 80.0,
-    "worldFile": "worlds/ignition_pulse/world.json"
-  },
-  {
-    "id": "calm_horizon",
-    "name": "Quiet Horizon",
-    "description": "Long bowed chamber cello over slow coastal swells.",
-    "category": "ease_in",
-    "science": "Long unhurried chamber cello chapters layered with 0.1 Hz cardiac-coherence surf",
+    "id": "ember_cabin",
+    "name": "Ember Cabin",
+    "description": "Cozy crackling hearth fire with warm timber cabin air.",
+    "category": "focus",
+    "science": "Non-periodic crackling wood hearth layered over warm cabin air for comforting acoustic masking",
     "kind": "textural",
     "bpm": 0.0,
-    "worldFile": "worlds/calm_horizon/world.json"
+    "worldFile": "worlds/ember_cabin/world.json"
   },
   {
     "id": "break_air",
