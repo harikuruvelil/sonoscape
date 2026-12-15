@@ -10,7 +10,7 @@
   "phrase_seconds": 31,
   "modulation_depth": 0.54,
   "focus_modulation": 0.9,
-  "generative": "analog",
+  "generative": "none",
   "ear_rest_bed": false,
   "stems": [
     {

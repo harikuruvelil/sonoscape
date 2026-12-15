@@ -10,7 +10,7 @@
   "phrase_seconds": 34,
   "modulation_depth": 0.55,
   "focus_modulation": 0.9,
-  "generative": "study",
+  "generative": "none",
   "ear_rest_bed": false,
   "stems": [
     {
