@@ -1,7 +1,7 @@
 {
   "id": "midnight_study",
   "name": "Midnight Study",
-  "description": "Unhurried felt Fender Rhodes in a quiet late-night room.",
+  "description": "Intimate felt Fender Rhodes & soft jazz-ambient chords in a late-night room.",
   "category": "focus",
   "science": "Soft evolving felt Rhodes & room tone; Study mode keeps reading crystal clear at 11.2 Hz alpha",
   "kind": "musical",
@@ -24,23 +24,32 @@
         "worlds/midnight_study/stems/rhodes_bed_c.m4a"
       ],
       "variant_gains": [
-        0.96706086,
-        1.1166463
+        0.9148813,
+        0.939944
       ],
       "loop_frames": 1440000,
       "preroll_frames": 4800
     },
     {
-      "role": "texture",
-      "gain_db": -8.0,
+      "role": "pulse",
+      "gain_db": -5.2,
       "looping": true,
       "energy": 1,
-      "procedural": "study_room",
-      "proc_variant_gain": 0.9767508
+      "url": "worlds/midnight_study/stems/brush_pulse.m4a",
+      "variants": [
+        "worlds/midnight_study/stems/brush_pulse_b.m4a",
+        "worlds/midnight_study/stems/brush_pulse_c.m4a"
+      ],
+      "variant_gains": [
+        0.9975046,
+        1.0188831
+      ],
+      "loop_frames": 1152000,
+      "preroll_frames": 4800
     },
     {
       "role": "ambience",
-      "gain_db": -8.5,
+      "gain_db": -6.5,
       "looping": true,
       "energy": 1,
       "url": "worlds/midnight_study/stems/warm_bass.m4a",
@@ -50,25 +59,16 @@
       "preroll_frames": 4800
     },
     {
-      "role": "pulse",
-      "gain_db": -8.0,
+      "role": "texture",
+      "gain_db": -10.5,
       "looping": true,
-      "energy": 2,
-      "url": "worlds/midnight_study/stems/brush_pulse.m4a",
-      "variants": [
-        "worlds/midnight_study/stems/brush_pulse_b.m4a",
-        "worlds/midnight_study/stems/brush_pulse_c.m4a"
-      ],
-      "variant_gains": [
-        0.96528524,
-        0.96466017
-      ],
-      "loop_frames": 1152000,
-      "preroll_frames": 4800
+      "energy": 1,
+      "procedural": "study_room",
+      "proc_variant_gain": 1.0339983
     },
     {
       "role": "texture",
-      "gain_db": -10.5,
+      "gain_db": -12.0,
       "looping": true,
       "energy": 2,
       "procedural": "pink_clarity",
@@ -78,47 +78,47 @@
   "scene_gains": [
     [
       1,
-      1.1203812
+      1.2215987
     ],
     [
       3,
-      1.097454
+      1.1161141
     ],
     [
       5,
-      1.006649
+      1.0003171
     ],
     [
       7,
-      0.98264694
+      0.9368156
     ],
     [
       9,
-      1.0986928
+      1.2165539
     ],
     [
       11,
-      1.07257
+      1.1088529
     ],
     [
       13,
-      0.9873872
+      0.985058
     ],
     [
       17,
-      1.112131
+      1.2194085
     ],
     [
       19,
-      1.0804437
+      1.1114396
     ],
     [
       21,
-      0.99347144
+      0.990929
     ],
     [
       25,
-      1.0863323
+      1.2012559
     ]
   ]
 }

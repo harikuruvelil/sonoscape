@@ -2,7 +2,7 @@
   {
     "id": "warm_synth",
     "name": "Warm Synth",
-    "description": "Slowly evolving vintage analog pads with gentle hypnotic depth.",
+    "description": "Evolving Juno & Prophet analog chords with a warm rolling synth pulse.",
     "category": "focus",
     "science": "Multi-chapter non-repeating analog harmonic flow carrying 15.5 Hz beta phase-locking",
     "kind": "musical",
@@ -12,7 +12,7 @@
   {
     "id": "midnight_study",
     "name": "Midnight Study",
-    "description": "Unhurried felt Fender Rhodes in a quiet late-night room.",
+    "description": "Intimate felt Fender Rhodes & soft jazz-ambient chords in a late-night room.",
     "category": "focus",
     "science": "Soft evolving felt Rhodes & room tone; Study mode keeps reading crystal clear at 11.2 Hz alpha",
     "kind": "musical",
@@ -42,7 +42,7 @@
   {
     "id": "ignition_pulse",
     "name": "Ignition Ramp",
-    "description": "Warm diffused marimba harmonics to ease smoothly into momentum.",
+    "description": "Articulate felt-mallet marimba & vibraphone polyrhythms for uplifting flow.",
     "category": "ease_in",
     "science": "Evolving wooden harmonic wash with gentle felt-mallet shimmer and alpha-to-beta ramp",
     "kind": "musical",

@@ -1,7 +1,7 @@
 {
   "id": "warm_synth",
   "name": "Warm Synth",
-  "description": "Slowly evolving vintage analog pads with gentle hypnotic depth.",
+  "description": "Evolving Juno & Prophet analog chords with a warm rolling synth pulse.",
   "category": "focus",
   "science": "Multi-chapter non-repeating analog harmonic flow carrying 15.5 Hz beta phase-locking",
   "kind": "musical",
@@ -24,49 +24,49 @@
         "worlds/warm_synth/stems/pad_c.m4a"
       ],
       "variant_gains": [
-        0.9772946,
-        0.9873605
+        0.9775359,
+        1.0038344
       ],
       "loop_frames": 1481143,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -5.5,
+      "gain_db": -4.6,
       "looping": true,
       "energy": 1,
-      "url": "worlds/warm_synth/stems/shimmer_pulse.m4a",
-      "variants": [
-        "worlds/warm_synth/stems/shimmer_pulse_b.m4a",
-        "worlds/warm_synth/stems/shimmer_pulse_c.m4a"
-      ],
-      "variant_gains": [
-        1.0187167,
-        0.98527324
-      ],
-      "loop_frames": 1152000,
-      "preroll_frames": 4800
-    },
-    {
-      "role": "pulse",
-      "gain_db": -9.5,
-      "looping": true,
-      "energy": 2,
       "url": "worlds/warm_synth/stems/sine_pulse.m4a",
       "variants": [
         "worlds/warm_synth/stems/sine_pulse_b.m4a",
         "worlds/warm_synth/stems/sine_pulse_c.m4a"
       ],
       "variant_gains": [
-        0.99729717,
-        0.9976255
+        0.99721706,
+        0.9976496
+      ],
+      "loop_frames": 1152000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -6.8,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/warm_synth/stems/shimmer_pulse.m4a",
+      "variants": [
+        "worlds/warm_synth/stems/shimmer_pulse_b.m4a",
+        "worlds/warm_synth/stems/shimmer_pulse_c.m4a"
+      ],
+      "variant_gains": [
+        0.98555344,
+        0.9598947
       ],
       "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
       "role": "melody",
-      "gain_db": -11.5,
+      "gain_db": -6.5,
       "looping": true,
       "energy": 2,
       "url": "worlds/warm_synth/stems/pentatonic.m4a",
@@ -77,7 +77,7 @@
     },
     {
       "role": "texture",
-      "gain_db": -11.0,
+      "gain_db": -12.5,
       "looping": true,
       "energy": 1,
       "procedural": "vinyl_air",
@@ -87,47 +87,47 @@
   "scene_gains": [
     [
       1,
-      0.8120007
+      0.8137555
     ],
     [
       3,
-      0.69113106
+      0.6847032
     ],
     [
       5,
-      0.7668823
+      0.7223922
     ],
     [
       7,
-      0.66250277
+      0.62671256
     ],
     [
       9,
-      0.80528516
+      0.7857367
     ],
     [
       11,
-      0.6888397
+      0.6672514
     ],
     [
       13,
-      0.76096576
+      0.7040013
     ],
     [
       17,
-      0.8061482
+      0.8095882
     ],
     [
       19,
-      0.6875166
+      0.68217796
     ],
     [
       21,
-      0.7619131
+      0.71949285
     ],
     [
       25,
-      0.79960734
+      0.7819703
     ]
   ]
 }

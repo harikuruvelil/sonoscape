@@ -23,7 +23,7 @@
     },
     {
       "role": "ambience",
-      "gain_db": -1.5,
+      "gain_db": 1.0,
       "looping": true,
       "energy": 1,
       "url": "worlds/calm_horizon/stems/stillness_drone.m4a",
@@ -32,15 +32,15 @@
         "worlds/calm_horizon/stems/stillness_drone_c.m4a"
       ],
       "variant_gains": [
-        0.89747053,
-        1.0548191
+        0.9907554,
+        1.0509605
       ],
       "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
       "role": "texture",
-      "gain_db": -7.5,
+      "gain_db": -8.0,
       "looping": true,
       "energy": 2,
       "procedural": "shore_wash",
@@ -48,7 +48,7 @@
     },
     {
       "role": "melody",
-      "gain_db": -10.5,
+      "gain_db": -6.8,
       "looping": true,
       "energy": 2,
       "url": "worlds/calm_horizon/stems/warm_bowls.m4a",
@@ -56,14 +56,14 @@
         "worlds/calm_horizon/stems/warm_bowls_b.m4a"
       ],
       "variant_gains": [
-        0.925056
+        1.0182731
       ],
       "loop_frames": 1488000,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -8.5,
+      "gain_db": -9.5,
       "looping": true,
       "energy": 1,
       "procedural": "steady_air",
@@ -77,43 +77,43 @@
     ],
     [
       3,
-      0.7735595
+      0.6218848
     ],
     [
       5,
-      1.3616991
+      1.3678305
     ],
     [
       7,
-      0.764027
+      0.61754006
     ],
     [
       9,
-      1.3952048
+      1.2914268
     ],
     [
       11,
-      0.7679244
+      0.60628337
     ],
     [
       13,
-      1.3398781
+      1.2518992
     ],
     [
       17,
-      1.363675
+      1.3748416
     ],
     [
       19,
-      0.7638391
+      0.6178005
     ],
     [
       21,
-      1.3104331
+      1.3259214
     ],
     [
       25,
-      1.3409332
+      1.2561883
     ]
   ]
 }

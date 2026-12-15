@@ -1,7 +1,7 @@
 {
   "id": "ignition_pulse",
   "name": "Ignition Ramp",
-  "description": "Warm diffused marimba harmonics to ease smoothly into momentum.",
+  "description": "Articulate felt-mallet marimba & vibraphone polyrhythms for uplifting flow.",
   "category": "ease_in",
   "science": "Evolving wooden harmonic wash with gentle felt-mallet shimmer and alpha-to-beta ramp",
   "kind": "musical",
@@ -24,15 +24,32 @@
         "worlds/ignition_pulse/stems/open_bed_c.m4a"
       ],
       "variant_gains": [
-        0.90904874,
-        0.99284726
+        0.96609294,
+        0.9326061
       ],
       "loop_frames": 1296000,
       "preroll_frames": 4800
     },
     {
+      "role": "pulse",
+      "gain_db": -5.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/ignition_pulse/stems/motor_pulse.m4a",
+      "variants": [
+        "worlds/ignition_pulse/stems/motor_pulse_b.m4a",
+        "worlds/ignition_pulse/stems/motor_pulse_c.m4a"
+      ],
+      "variant_gains": [
+        0.949248,
+        1.0102353
+      ],
+      "loop_frames": 1008000,
+      "preroll_frames": 4800
+    },
+    {
       "role": "ambience",
-      "gain_db": -8.5,
+      "gain_db": -6.8,
       "looping": true,
       "energy": 1,
       "url": "worlds/ignition_pulse/stems/sub_ground.m4a",
@@ -42,27 +59,10 @@
       "preroll_frames": 4800
     },
     {
-      "role": "pulse",
-      "gain_db": -7.8,
+      "role": "texture",
+      "gain_db": -11.5,
       "looping": true,
       "energy": 2,
-      "url": "worlds/ignition_pulse/stems/motor_pulse.m4a",
-      "variants": [
-        "worlds/ignition_pulse/stems/motor_pulse_b.m4a",
-        "worlds/ignition_pulse/stems/motor_pulse_c.m4a"
-      ],
-      "variant_gains": [
-        1.4417979,
-        0.93538594
-      ],
-      "loop_frames": 1008000,
-      "preroll_frames": 4800
-    },
-    {
-      "role": "texture",
-      "gain_db": -9.5,
-      "looping": true,
-      "energy": 1,
       "procedural": "pink_clarity",
       "proc_variant_gain": 1.0346032
     }
@@ -70,31 +70,31 @@
   "scene_gains": [
     [
       1,
-      0.78893155
+      0.86233765
     ],
     [
       3,
-      0.7482649
+      0.7698306
     ],
     [
       5,
-      0.7530968
+      0.7870515
     ],
     [
       7,
-      0.71542215
+      0.71905583
     ],
     [
       9,
-      0.780471
+      0.85527056
     ],
     [
       11,
-      0.7410932
+      0.7647686
     ],
     [
       13,
-      0.74574125
+      0.7815846
     ]
   ]
 }
