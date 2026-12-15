@@ -1,0 +1,110 @@
+{
+  "id": "deep_brown",
+  "name": "Deep Brown Focus",
+  "description": "Deep, velvety noise with warm harmonic cloud that masks nearby voices.",
+  "category": "focus",
+  "science": "Non-repeating velvet brown-pink cocoon tuned so >60% energy rides inside the 14\u201316 Hz beta band",
+  "kind": "textural",
+  "bpm": 0.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 60,
+  "modulation_depth": 0.45,
+  "focus_modulation": 0.68,
+  "generative": "brown",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "velvet_brown",
+      "proc_variant_gain": 1.0305398
+    },
+    {
+      "role": "ambience",
+      "gain_db": -8.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "sub_tide",
+      "proc_variant_gain": 0.7975428
+    },
+    {
+      "role": "texture",
+      "gain_db": -7.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "pink_mask",
+      "proc_variant_gain": 1.0529095
+    },
+    {
+      "role": "pulse",
+      "gain_db": -5.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/deep_brown/stems/neural_shimmer.m4a",
+      "variants": [
+        "worlds/deep_brown/stems/neural_shimmer_b.m4a"
+      ],
+      "variant_gains": [
+        1.1032685
+      ],
+      "loop_frames": 480000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -7.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "focus_drive",
+      "proc_variant_gain": 1.0222048
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.5226642
+    ],
+    [
+      3,
+      1.4869381
+    ],
+    [
+      5,
+      1.4353806
+    ],
+    [
+      7,
+      1.4053994
+    ],
+    [
+      9,
+      0.93099904
+    ],
+    [
+      11,
+      0.9244167
+    ],
+    [
+      13,
+      0.9081764
+    ],
+    [
+      17,
+      1.4440992
+    ],
+    [
+      19,
+      1.4135904
+    ],
+    [
+      21,
+      1.3689282
+    ],
+    [
+      25,
+      0.9139807
+    ]
+  ]
+}

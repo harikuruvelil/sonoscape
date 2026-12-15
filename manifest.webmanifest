@@ -1,0 +1,16 @@
+{
+  "name": "Sonoscape — Focus Audio",
+  "short_name": "Sonoscape",
+  "description": "Psychoacoustic focus audio engine powered by Rust WebAssembly and AudioWorklet.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#161618",
+  "theme_color": "#161618",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

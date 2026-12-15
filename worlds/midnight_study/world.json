@@ -1,0 +1,127 @@
+{
+  "id": "midnight_study",
+  "name": "Midnight Study",
+  "description": "Warm felt Fender Rhodes chords with silky jazz brushes.",
+  "category": "focus",
+  "science": "80 BPM felt Rhodes and room tone; Study mode pulls melody back -16 dB and adds speech-band masking",
+  "kind": "musical",
+  "bpm": 80.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 48,
+  "modulation_depth": 0.5,
+  "focus_modulation": 0.9,
+  "generative": "study",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/midnight_study/stems/rhodes_bed.m4a",
+      "variants": [
+        "worlds/midnight_study/stems/rhodes_bed_b.m4a"
+      ],
+      "variant_gains": [
+        1.1187156
+      ],
+      "loop_frames": 864000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -7.5,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/midnight_study/stems/warm_bass.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 864000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -4.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/midnight_study/stems/brush_pulse.m4a",
+      "variants": [
+        "worlds/midnight_study/stems/brush_pulse_b.m4a"
+      ],
+      "variant_gains": [
+        0.85572165
+      ],
+      "loop_frames": 576000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -9.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "study_room",
+      "proc_variant_gain": 1.0339983
+    },
+    {
+      "role": "melody",
+      "gain_db": -10.5,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/midnight_study/stems/muted_harmonics.m4a",
+      "variants": [
+        "worlds/midnight_study/stems/muted_harmonics_b.m4a"
+      ],
+      "variant_gains": [
+        0.9920008
+      ],
+      "loop_frames": 864000,
+      "preroll_frames": 4800
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      0.87168086
+    ],
+    [
+      3,
+      0.79310346
+    ],
+    [
+      5,
+      0.69121057
+    ],
+    [
+      7,
+      0.6499955
+    ],
+    [
+      9,
+      0.8569658
+    ],
+    [
+      11,
+      0.78188276
+    ],
+    [
+      13,
+      0.68391067
+    ],
+    [
+      17,
+      0.854777
+    ],
+    [
+      19,
+      0.78030944
+    ],
+    [
+      21,
+      0.6827007
+    ],
+    [
+      25,
+      0.8408837
+    ]
+  ]
+}

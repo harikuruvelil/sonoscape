@@ -1,0 +1,127 @@
+{
+  "id": "ignition_pulse",
+  "name": "Ignition Ramp",
+  "description": "Warm wooden marimba and kalimba rhythm to break starting inertia.",
+  "category": "ease_in",
+  "science": "80 BPM organic felt-mallet marimba groove with ISO alpha-to-beta ramp to overcome inertia",
+  "kind": "musical",
+  "bpm": 80.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 48,
+  "modulation_depth": 0.5,
+  "focus_modulation": 1.0,
+  "generative": "ignition",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/ignition_pulse/stems/open_bed.m4a",
+      "variants": [
+        "worlds/ignition_pulse/stems/open_bed_b.m4a"
+      ],
+      "variant_gains": [
+        1.0612988
+      ],
+      "loop_frames": 864000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -8.0,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/ignition_pulse/stems/sub_ground.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 864000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -2.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/ignition_pulse/stems/motor_pulse.m4a",
+      "variants": [
+        "worlds/ignition_pulse/stems/motor_pulse_b.m4a"
+      ],
+      "variant_gains": [
+        0.8098337
+      ],
+      "loop_frames": 576000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -9.5,
+      "looping": true,
+      "energy": 1,
+      "procedural": "pink_clarity",
+      "proc_variant_gain": 1.0346032
+    },
+    {
+      "role": "melody",
+      "gain_db": -9.5,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/ignition_pulse/stems/harmonic_spark.m4a",
+      "variants": [
+        "worlds/ignition_pulse/stems/harmonic_spark_b.m4a"
+      ],
+      "variant_gains": [
+        0.9240283
+      ],
+      "loop_frames": 864000,
+      "preroll_frames": 4800
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      0.76515055
+    ],
+    [
+      3,
+      0.7173382
+    ],
+    [
+      5,
+      0.6629067
+    ],
+    [
+      7,
+      0.63093543
+    ],
+    [
+      9,
+      0.7575803
+    ],
+    [
+      11,
+      0.71105057
+    ],
+    [
+      13,
+      0.65778875
+    ],
+    [
+      17,
+      0.7577149
+    ],
+    [
+      19,
+      0.7112011
+    ],
+    [
+      21,
+      0.6588102
+    ],
+    [
+      25,
+      0.7504293
+    ]
+  ]
+}

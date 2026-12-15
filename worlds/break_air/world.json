@@ -1,0 +1,93 @@
+{
+  "id": "break_air",
+  "name": "Break Air",
+  "description": "Sunlit meadow air, distant woodland birds and warm singing bowls.",
+  "category": "break",
+  "science": "Attention Restoration Theory soft-fascination nature cues for Default Mode Network recovery",
+  "kind": "break",
+  "bpm": 0.0,
+  "target_lufs": -25.0,
+  "phrase_seconds": 60,
+  "modulation_depth": 0.38,
+  "focus_modulation": 0.0,
+  "generative": "meadow",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "texture",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "open_air",
+      "proc_variant_gain": 0.99874145
+    },
+    {
+      "role": "texture",
+      "gain_db": -8.8,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/break_air/stems/bird_calls.m4a",
+      "variants": [
+        "worlds/break_air/stems/bird_calls_b.m4a"
+      ],
+      "variant_gains": [
+        0.5257959
+      ],
+      "loop_frames": 960000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "melody",
+      "gain_db": -10.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/break_air/stems/bells.m4a",
+      "variants": [
+        "worlds/break_air/stems/bells_b.m4a"
+      ],
+      "variant_gains": [
+        1.1401694
+      ],
+      "loop_frames": 1152000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -13.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "meadow_breeze",
+      "proc_variant_gain": 1.1133063
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.5954561
+    ],
+    [
+      3,
+      1.5874603
+    ],
+    [
+      5,
+      1.4461857
+    ],
+    [
+      7,
+      1.4421737
+    ],
+    [
+      9,
+      1.5674847
+    ],
+    [
+      11,
+      1.5621219
+    ],
+    [
+      13,
+      1.4266523
+    ]
+  ]
+}

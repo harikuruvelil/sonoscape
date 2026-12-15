@@ -1,0 +1,72 @@
+[
+  {
+    "id": "warm_synth",
+    "name": "Warm Synth",
+    "description": "Lush vintage analog synth pads over a hypnotic driving pulse.",
+    "category": "focus",
+    "science": "Non-lyrical analog pads and hypnotic muted pulse locked into 15\u201316 Hz beta phase-locking",
+    "kind": "musical",
+    "bpm": 70.0,
+    "worldFile": "worlds/warm_synth/world.json"
+  },
+  {
+    "id": "midnight_study",
+    "name": "Midnight Study",
+    "description": "Warm felt Fender Rhodes chords with silky jazz brushes.",
+    "category": "focus",
+    "science": "80 BPM felt Rhodes and room tone; Study mode pulls melody back -16 dB and adds speech-band masking",
+    "kind": "musical",
+    "bpm": 80.0,
+    "worldFile": "worlds/midnight_study/world.json"
+  },
+  {
+    "id": "rain_room",
+    "name": "Rain Room",
+    "description": "Authentic steady rain tapping on the window of a quiet room.",
+    "category": "focus",
+    "science": "Non-repeating broadband rain curtain paired with acoustic indoor window droplets for speech masking",
+    "kind": "textural",
+    "bpm": 0.0,
+    "worldFile": "worlds/rain_room/world.json"
+  },
+  {
+    "id": "deep_brown",
+    "name": "Deep Brown Focus",
+    "description": "Deep, velvety noise with warm harmonic cloud that masks nearby voices.",
+    "category": "focus",
+    "science": "Non-repeating velvet brown-pink cocoon tuned so >60% energy rides inside the 14\u201316 Hz beta band",
+    "kind": "textural",
+    "bpm": 0.0,
+    "worldFile": "worlds/deep_brown/world.json"
+  },
+  {
+    "id": "ignition_pulse",
+    "name": "Ignition Ramp",
+    "description": "Warm wooden marimba and kalimba rhythm to break starting inertia.",
+    "category": "ease_in",
+    "science": "80 BPM organic felt-mallet marimba groove with ISO alpha-to-beta ramp to overcome inertia",
+    "kind": "musical",
+    "bpm": 80.0,
+    "worldFile": "worlds/ignition_pulse/world.json"
+  },
+  {
+    "id": "calm_horizon",
+    "name": "Quiet Horizon",
+    "description": "Warm bowed cello and slow coastal swells to breathe with.",
+    "category": "ease_in",
+    "science": "Slow 10-second breathing swell (4s in, 6s out) layered with bowed chamber cello and biophilic surf",
+    "kind": "textural",
+    "bpm": 0.0,
+    "worldFile": "worlds/calm_horizon/world.json"
+  },
+  {
+    "id": "break_air",
+    "name": "Break Air",
+    "description": "Sunlit meadow air, distant woodland birds and warm singing bowls.",
+    "category": "break",
+    "science": "Attention Restoration Theory soft-fascination nature cues for Default Mode Network recovery",
+    "kind": "break",
+    "bpm": 0.0,
+    "worldFile": "worlds/break_air/world.json"
+  }
+]

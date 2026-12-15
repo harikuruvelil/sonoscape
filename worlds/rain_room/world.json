@@ -1,0 +1,110 @@
+{
+  "id": "rain_room",
+  "name": "Rain Room",
+  "description": "Authentic steady rain tapping on the window of a quiet room.",
+  "category": "focus",
+  "science": "Non-repeating broadband rain curtain paired with acoustic indoor window droplets for speech masking",
+  "kind": "textural",
+  "bpm": 0.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 64,
+  "modulation_depth": 0.5,
+  "focus_modulation": 0.72,
+  "generative": "rain",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "rain_bed",
+      "proc_variant_gain": 0.99528706
+    },
+    {
+      "role": "texture",
+      "gain_db": -4.2,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/rain_room/stems/droplets.m4a",
+      "variants": [
+        "worlds/rain_room/stems/droplets_b.m4a"
+      ],
+      "variant_gains": [
+        0.5092416
+      ],
+      "loop_frames": 720000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "ambience",
+      "gain_db": -10.0,
+      "looping": true,
+      "energy": 2,
+      "procedural": "room_thunder",
+      "proc_variant_gain": 0.9710435
+    },
+    {
+      "role": "texture",
+      "gain_db": -9.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "wind_swells",
+      "proc_variant_gain": 0.93452245
+    },
+    {
+      "role": "pulse",
+      "gain_db": -7.5,
+      "looping": true,
+      "energy": 1,
+      "procedural": "window_patter",
+      "proc_variant_gain": 1.033973
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.6958594
+    ],
+    [
+      3,
+      1.6883763
+    ],
+    [
+      5,
+      1.6311936
+    ],
+    [
+      7,
+      1.6228185
+    ],
+    [
+      9,
+      1.6646353
+    ],
+    [
+      11,
+      1.6520653
+    ],
+    [
+      13,
+      1.6033328
+    ],
+    [
+      17,
+      1.6163489
+    ],
+    [
+      19,
+      1.6136749
+    ],
+    [
+      21,
+      1.5603001
+    ],
+    [
+      25,
+      1.5893968
+    ]
+  ]
+}

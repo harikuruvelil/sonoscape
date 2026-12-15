@@ -1,0 +1,117 @@
+{
+  "id": "calm_horizon",
+  "name": "Quiet Horizon",
+  "description": "Warm bowed cello and slow coastal swells to breathe with.",
+  "category": "ease_in",
+  "science": "Slow 10-second breathing swell (4s in, 6s out) layered with bowed chamber cello and biophilic surf",
+  "kind": "textural",
+  "bpm": 0.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 60,
+  "modulation_depth": 0.46,
+  "focus_modulation": 0.65,
+  "generative": "horizon",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "breath_horizon",
+      "proc_variant_gain": 1.0958773
+    },
+    {
+      "role": "ambience",
+      "gain_db": -1.5,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/calm_horizon/stems/stillness_drone.m4a",
+      "variants": [
+        "worlds/calm_horizon/stems/stillness_drone_b.m4a"
+      ],
+      "variant_gains": [
+        1.0079076
+      ],
+      "loop_frames": 480000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -7.5,
+      "looping": true,
+      "energy": 2,
+      "procedural": "shore_wash",
+      "proc_variant_gain": 1.1356214
+    },
+    {
+      "role": "melody",
+      "gain_db": -9.0,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/calm_horizon/stems/warm_bowls.m4a",
+      "variants": [
+        "worlds/calm_horizon/stems/warm_bowls_b.m4a"
+      ],
+      "variant_gains": [
+        1.035993
+      ],
+      "loop_frames": 1152000,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -8.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "steady_air",
+      "proc_variant_gain": 1.0142802
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      1.4217201
+    ],
+    [
+      3,
+      0.7076556
+    ],
+    [
+      5,
+      1.3616991
+    ],
+    [
+      7,
+      0.7000919
+    ],
+    [
+      9,
+      1.3040985
+    ],
+    [
+      11,
+      0.69501716
+    ],
+    [
+      13,
+      1.257605
+    ],
+    [
+      17,
+      1.3571876
+    ],
+    [
+      19,
+      0.6996443
+    ],
+    [
+      21,
+      1.3046722
+    ],
+    [
+      25,
+      1.2540429
+    ]
+  ]
+}

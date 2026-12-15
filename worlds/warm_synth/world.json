@@ -1,0 +1,123 @@
+{
+  "id": "warm_synth",
+  "name": "Warm Synth",
+  "description": "Lush vintage analog synth pads over a hypnotic driving pulse.",
+  "category": "focus",
+  "science": "Non-lyrical analog pads and hypnotic muted pulse locked into 15\u201316 Hz beta phase-locking",
+  "kind": "musical",
+  "bpm": 70.0,
+  "target_lufs": -23.0,
+  "phrase_seconds": 55,
+  "modulation_depth": 0.55,
+  "focus_modulation": 0.95,
+  "generative": "analog",
+  "ear_rest_bed": false,
+  "stems": [
+    {
+      "role": "bed",
+      "gain_db": 0.0,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/warm_synth/stems/pad.m4a",
+      "variants": [
+        "worlds/warm_synth/stems/pad_b.m4a"
+      ],
+      "variant_gains": [
+        0.98625165
+      ],
+      "loop_frames": 987429,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "pulse",
+      "gain_db": -6.5,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/warm_synth/stems/sine_pulse.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1316571,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "melody",
+      "gain_db": -10.0,
+      "looping": true,
+      "energy": 2,
+      "url": "worlds/warm_synth/stems/pentatonic.m4a",
+      "variants": [],
+      "variant_gains": [],
+      "loop_frames": 1316571,
+      "preroll_frames": 4800
+    },
+    {
+      "role": "texture",
+      "gain_db": -11.0,
+      "looping": true,
+      "energy": 1,
+      "procedural": "vinyl_air",
+      "proc_variant_gain": 1.0002062
+    },
+    {
+      "role": "pulse",
+      "gain_db": -2.4,
+      "looping": true,
+      "energy": 1,
+      "url": "worlds/warm_synth/stems/shimmer_pulse.m4a",
+      "variants": [
+        "worlds/warm_synth/stems/shimmer_pulse_b.m4a"
+      ],
+      "variant_gains": [
+        0.9723814
+      ],
+      "loop_frames": 658286,
+      "preroll_frames": 4800
+    }
+  ],
+  "scene_gains": [
+    [
+      1,
+      0.6745642
+    ],
+    [
+      3,
+      0.6273341
+    ],
+    [
+      5,
+      0.6658561
+    ],
+    [
+      7,
+      0.62058353
+    ],
+    [
+      9,
+      0.67095596
+    ],
+    [
+      11,
+      0.6245434
+    ],
+    [
+      13,
+      0.6624773
+    ],
+    [
+      17,
+      0.6009318
+    ],
+    [
+      19,
+      0.5667026
+    ],
+    [
+      21,
+      0.5948546
+    ],
+    [
+      25,
+      0.5983711
+    ]
+  ]
+}
