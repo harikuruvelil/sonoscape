@@ -132,6 +132,9 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
         case 'start_break':
           this.wasm.engine_start_break(msg.adaptive ? 1 : 0, msg.silent ? 1 : 0, msg.durationSeconds >>> 0);
           break;
+        case 'set_break_silent':
+          this.wasm.engine_set_break_silent(msg.silent ? 1 : 0);
+          break;
         case 'stop':
           this.wasm.engine_stop();
           break;
