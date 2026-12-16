@@ -1,0 +1,269 @@
+{
+ "tileId": "velvet_house",
+ "name": "Velvet House",
+ "baseBpm": 120,
+ "character": "Warm jazz-inflected deep house: round kick, soft clap, airy hats, a Fender Rhodes playing extended chords (9ths, 11ths), a Juno pad underneath, a round plucky deep-house bass, soft synth plucks and vinyl warmth. Smooth, soulful, late-night.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2",
+    "kick_3"
+   ]
+  },
+  {
+   "id": "clap",
+   "kind": "clap",
+   "pitched": false,
+   "sounds": [
+    "clap_1",
+    "clap_2",
+    "clap_3"
+   ]
+  },
+  {
+   "id": "hat",
+   "kind": "hat",
+   "pitched": false,
+   "sounds": [
+    "hat_1",
+    "hat_2",
+    "hat_3"
+   ]
+  },
+  {
+   "id": "ohat",
+   "kind": "open_hat",
+   "pitched": false,
+   "sounds": [
+    "ohat_1",
+    "ohat_2",
+    "ohat_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2",
+    "shaker_3"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    33,
+    50
+   ]
+  },
+  {
+   "id": "rhodes",
+   "kind": "keys",
+   "pitched": true,
+   "sounds": [
+    "rhodes_1"
+   ],
+   "range": [
+    52,
+    79
+   ]
+  },
+  {
+   "id": "pad",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "pad_1",
+    "pad_2",
+    "pad_3"
+   ],
+   "range": [
+    50,
+    76
+   ]
+  },
+  {
+   "id": "pluck",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "pluck_1",
+    "pluck_2",
+    "pluck_3"
+   ],
+   "range": [
+    60,
+    84
+   ]
+  },
+  {
+   "id": "vinyl",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "vinyl_1",
+    "vinyl_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.31
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.292
+  },
+  {
+   "id": "kick_3",
+   "slot": "kick",
+   "seconds": 0.263
+  },
+  {
+   "id": "clap_1",
+   "slot": "clap",
+   "seconds": 0.643
+  },
+  {
+   "id": "clap_2",
+   "slot": "clap",
+   "seconds": 0.595
+  },
+  {
+   "id": "clap_3",
+   "slot": "clap",
+   "seconds": 0.607
+  },
+  {
+   "id": "hat_1",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_2",
+   "slot": "hat",
+   "seconds": 0.28
+  },
+  {
+   "id": "hat_3",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "ohat_1",
+   "slot": "ohat",
+   "seconds": 1.0
+  },
+  {
+   "id": "ohat_2",
+   "slot": "ohat",
+   "seconds": 1.0
+  },
+  {
+   "id": "ohat_3",
+   "slot": "ohat",
+   "seconds": 1.0
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_3",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "seconds": 1.775,
+   "rootMidi": 35.96
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "seconds": 1.99,
+   "rootMidi": 35.88
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "seconds": 1.74,
+   "rootMidi": 36.01
+  },
+  {
+   "id": "rhodes_1",
+   "slot": "rhodes",
+   "seconds": 3.0,
+   "rootMidi": 60.04
+  },
+  {
+   "id": "pad_1",
+   "slot": "pad",
+   "seconds": 8.457,
+   "rootMidi": 60.01
+  },
+  {
+   "id": "pad_2",
+   "slot": "pad",
+   "seconds": 8.789,
+   "rootMidi": 60.01
+  },
+  {
+   "id": "pad_3",
+   "slot": "pad",
+   "seconds": 8.775,
+   "rootMidi": 59.99
+  },
+  {
+   "id": "pluck_1",
+   "slot": "pluck",
+   "seconds": 1.405,
+   "rootMidi": 71.73
+  },
+  {
+   "id": "pluck_2",
+   "slot": "pluck",
+   "seconds": 1.502,
+   "rootMidi": 59.86
+  },
+  {
+   "id": "pluck_3",
+   "slot": "pluck",
+   "seconds": 1.785,
+   "rootMidi": 59.85
+  },
+  {
+   "id": "vinyl_1",
+   "slot": "vinyl",
+   "seconds": 20.0
+  },
+  {
+   "id": "vinyl_2",
+   "slot": "vinyl",
+   "seconds": 20.0
+  }
+ ]
+}

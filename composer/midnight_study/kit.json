@@ -1,0 +1,201 @@
+{
+ "tileId": "midnight_study",
+ "name": "Midnight Study",
+ "baseBpm": 80,
+ "character": "Intimate late-night jazz-ambient room: felt Fender Rhodes, upright bass, soft brushed drums and ride, a gentle vibraphone and a quiet organ pad, room tone. Hushed, warm, close, unhurried.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2",
+    "kick_3"
+   ]
+  },
+  {
+   "id": "brush",
+   "kind": "snare",
+   "pitched": false,
+   "sounds": [
+    "brush_1",
+    "brush_2",
+    "brush_3"
+   ]
+  },
+  {
+   "id": "ride",
+   "kind": "ride",
+   "pitched": false,
+   "sounds": [
+    "ride_1",
+    "ride_2",
+    "ride_3"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    31,
+    50
+   ]
+  },
+  {
+   "id": "vibes",
+   "kind": "bell",
+   "pitched": true,
+   "sounds": [
+    "vibes_1",
+    "vibes_2",
+    "vibes_3"
+   ],
+   "range": [
+    57,
+    84
+   ]
+  },
+  {
+   "id": "organ",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "organ_1",
+    "organ_2",
+    "organ_3"
+   ],
+   "range": [
+    48,
+    76
+   ]
+  },
+  {
+   "id": "room",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "room_1",
+    "room_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "kick_3",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "brush_1",
+   "slot": "brush",
+   "seconds": 0.8
+  },
+  {
+   "id": "brush_2",
+   "slot": "brush",
+   "seconds": 0.8
+  },
+  {
+   "id": "brush_3",
+   "slot": "brush",
+   "seconds": 0.795
+  },
+  {
+   "id": "ride_1",
+   "slot": "ride",
+   "seconds": 1.6
+  },
+  {
+   "id": "ride_2",
+   "slot": "ride",
+   "seconds": 1.6
+  },
+  {
+   "id": "ride_3",
+   "slot": "ride",
+   "seconds": 1.6
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "seconds": 1.977,
+   "rootMidi": 36.02
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 36.0
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 35.98
+  },
+  {
+   "id": "vibes_1",
+   "slot": "vibes",
+   "seconds": 2.593,
+   "rootMidi": 60.03
+  },
+  {
+   "id": "vibes_2",
+   "slot": "vibes",
+   "seconds": 2.429,
+   "rootMidi": 60.04
+  },
+  {
+   "id": "vibes_3",
+   "slot": "vibes",
+   "seconds": 2.438,
+   "rootMidi": 60.03
+  },
+  {
+   "id": "organ_1",
+   "slot": "organ",
+   "seconds": 8.651,
+   "rootMidi": 59.96
+  },
+  {
+   "id": "organ_2",
+   "slot": "organ",
+   "seconds": 9.008,
+   "rootMidi": 59.85
+  },
+  {
+   "id": "organ_3",
+   "slot": "organ",
+   "seconds": 8.863,
+   "rootMidi": 48.02
+  },
+  {
+   "id": "room_1",
+   "slot": "room",
+   "seconds": 20.0
+  },
+  {
+   "id": "room_2",
+   "slot": "room",
+   "seconds": 20.0
+  }
+ ]
+}

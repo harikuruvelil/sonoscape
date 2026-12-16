@@ -1,0 +1,194 @@
+{
+ "tileId": "tape_loft",
+ "name": "Tape Loft",
+ "baseBpm": 75,
+ "character": "Warm lo-fi hip-hop loft: dusty kick, soft snare, lazy hats with swing, a round electric bass, a lo-fi Rhodes, muted jazz guitar notes, tape hiss and vinyl. Relaxed pocket groove, nostalgic.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2",
+    "kick_3"
+   ]
+  },
+  {
+   "id": "snare",
+   "kind": "snare",
+   "pitched": false,
+   "sounds": [
+    "snare_1",
+    "snare_2",
+    "snare_3"
+   ]
+  },
+  {
+   "id": "hat",
+   "kind": "hat",
+   "pitched": false,
+   "sounds": [
+    "hat_1",
+    "hat_2",
+    "hat_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2",
+    "shaker_3"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    31,
+    50
+   ]
+  },
+  {
+   "id": "guitar",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "guitar_1",
+    "guitar_2",
+    "guitar_3"
+   ],
+   "range": [
+    52,
+    76
+   ]
+  },
+  {
+   "id": "tape",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "tape_1",
+    "tape_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.846
+  },
+  {
+   "id": "kick_3",
+   "slot": "kick",
+   "seconds": 0.878
+  },
+  {
+   "id": "snare_1",
+   "slot": "snare",
+   "seconds": 0.747
+  },
+  {
+   "id": "snare_2",
+   "slot": "snare",
+   "seconds": 0.611
+  },
+  {
+   "id": "snare_3",
+   "slot": "snare",
+   "seconds": 0.515
+  },
+  {
+   "id": "hat_1",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_2",
+   "slot": "hat",
+   "seconds": 0.142
+  },
+  {
+   "id": "hat_3",
+   "slot": "hat",
+   "seconds": 0.328
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_3",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 36.14
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 36.07
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 36.04
+  },
+  {
+   "id": "guitar_1",
+   "slot": "guitar",
+   "seconds": 1.778,
+   "rootMidi": 60.24
+  },
+  {
+   "id": "guitar_2",
+   "slot": "guitar",
+   "seconds": 1.742,
+   "rootMidi": 47.19
+  },
+  {
+   "id": "guitar_3",
+   "slot": "guitar",
+   "seconds": 1.776,
+   "rootMidi": 60.18
+  },
+  {
+   "id": "tape_1",
+   "slot": "tape",
+   "seconds": 20.0
+  },
+  {
+   "id": "tape_2",
+   "slot": "tape",
+   "seconds": 20.0
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "tileId": "warm_synth",
+ "name": "Warm Synth",
+ "baseBpm": 70,
+ "character": "Evolving warm analog synthesizers: Juno and Prophet polysynth chords, a warm Moog bass, a gently rolling analog arpeggio pulse, soft round kick and brushed snare when there are drums, tape hiss. Nostalgic, warm, slow-moving harmony.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2",
+    "kick_3"
+   ]
+  },
+  {
+   "id": "snare",
+   "kind": "snare",
+   "pitched": false,
+   "sounds": [
+    "snare_1",
+    "snare_2",
+    "snare_3"
+   ]
+  },
+  {
+   "id": "hat",
+   "kind": "hat",
+   "pitched": false,
+   "sounds": [
+    "hat_1",
+    "hat_2",
+    "hat_3"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    33,
+    52
+   ]
+  },
+  {
+   "id": "poly",
+   "kind": "keys",
+   "pitched": true,
+   "sounds": [
+    "poly_1",
+    "poly_2",
+    "poly_3"
+   ],
+   "range": [
+    50,
+    79
+   ]
+  },
+  {
+   "id": "pad",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "pad_1",
+    "pad_2",
+    "pad_3"
+   ],
+   "range": [
+    48,
+    76
+   ]
+  },
+  {
+   "id": "arp",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "arp_1",
+    "arp_2",
+    "arp_3"
+   ],
+   "range": [
+    55,
+    84
+   ]
+  },
+  {
+   "id": "tape",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "tape_1",
+    "tape_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.505
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.46
+  },
+  {
+   "id": "kick_3",
+   "slot": "kick",
+   "seconds": 0.386
+  },
+  {
+   "id": "snare_1",
+   "slot": "snare",
+   "seconds": 0.8
+  },
+  {
+   "id": "snare_2",
+   "slot": "snare",
+   "seconds": 0.8
+  },
+  {
+   "id": "snare_3",
+   "slot": "snare",
+   "seconds": 0.8
+  },
+  {
+   "id": "hat_1",
+   "slot": "hat",
+   "seconds": 0.239
+  },
+  {
+   "id": "hat_2",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_3",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 35.98
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 36.04
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 36.18
+  },
+  {
+   "id": "poly_1",
+   "slot": "poly",
+   "seconds": 3.0,
+   "rootMidi": 59.81
+  },
+  {
+   "id": "poly_2",
+   "slot": "poly",
+   "seconds": 3.0,
+   "rootMidi": 59.83
+  },
+  {
+   "id": "poly_3",
+   "slot": "poly",
+   "seconds": 3.0,
+   "rootMidi": 59.83
+  },
+  {
+   "id": "pad_1",
+   "slot": "pad",
+   "seconds": 8.927,
+   "rootMidi": 59.91
+  },
+  {
+   "id": "pad_2",
+   "slot": "pad",
+   "seconds": 8.564,
+   "rootMidi": 59.95
+  },
+  {
+   "id": "pad_3",
+   "slot": "pad",
+   "seconds": 8.703,
+   "rootMidi": 59.9
+  },
+  {
+   "id": "arp_1",
+   "slot": "arp",
+   "seconds": 1.841,
+   "rootMidi": 59.81
+  },
+  {
+   "id": "arp_2",
+   "slot": "arp",
+   "seconds": 1.67,
+   "rootMidi": 59.87
+  },
+  {
+   "id": "arp_3",
+   "slot": "arp",
+   "seconds": 1.875,
+   "rootMidi": 59.74
+  },
+  {
+   "id": "tape_1",
+   "slot": "tape",
+   "seconds": 20.0
+  },
+  {
+   "id": "tape_2",
+   "slot": "tape",
+   "seconds": 20.0
+  }
+ ]
+}

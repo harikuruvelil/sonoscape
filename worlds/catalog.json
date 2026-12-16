@@ -30,16 +30,6 @@
     "worldFile": "worlds/micro_pulse/world.json"
   },
   {
-    "id": "composer_house",
-    "name": "Composer \u00b7 House Focus",
-    "description": "Deep house written note by note from an ElevenLabs one-shot kit \u2014 F minor, 120 BPM.",
-    "category": "house",
-    "science": "Vocal-free 120 BPM deep house composed from generated one-shots: steady kick, calm i\u2013VI\u2013iv\u2013v harmony, sparse motif",
-    "kind": "musical",
-    "bpm": 120.0,
-    "worldFile": "worlds/composer_house/world.json"
-  },
-  {
     "id": "warm_synth",
     "name": "Warm Synth",
     "description": "Evolving Juno & Prophet analog chords with a warm rolling synth pulse.",

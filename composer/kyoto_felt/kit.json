@@ -1,0 +1,233 @@
+{
+ "tileId": "kyoto_felt",
+ "name": "Kyoto Felt",
+ "baseBpm": 96,
+ "character": "Intimate neo-classical chamber: close-mic felt upright piano, warm chamber strings and cello, a soft upright bass, a music-box celesta, soft woodblock and hand-tap percussion at most. Delicate, pensive, clear.",
+ "slots": [
+  {
+   "id": "tap",
+   "kind": "perc",
+   "pitched": false,
+   "sounds": [
+    "tap_1",
+    "tap_2",
+    "tap_3"
+   ]
+  },
+  {
+   "id": "block",
+   "kind": "rim",
+   "pitched": false,
+   "sounds": [
+    "block_1",
+    "block_2",
+    "block_3"
+   ]
+  },
+  {
+   "id": "piano",
+   "kind": "keys",
+   "pitched": true,
+   "sounds": [
+    "piano_1",
+    "piano_2",
+    "piano_3"
+   ],
+   "range": [
+    45,
+    84
+   ]
+  },
+  {
+   "id": "strings",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "strings_1",
+    "strings_2",
+    "strings_3"
+   ],
+   "range": [
+    48,
+    79
+   ]
+  },
+  {
+   "id": "cello",
+   "kind": "lead",
+   "pitched": true,
+   "sounds": [
+    "cello_1",
+    "cello_2",
+    "cello_3"
+   ],
+   "range": [
+    36,
+    64
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2"
+   ],
+   "range": [
+    31,
+    50
+   ]
+  },
+  {
+   "id": "celesta",
+   "kind": "bell",
+   "pitched": true,
+   "sounds": [
+    "celesta_1",
+    "celesta_2",
+    "celesta_3"
+   ],
+   "range": [
+    60,
+    91
+   ]
+  },
+  {
+   "id": "room",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "room_1",
+    "room_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "tap_1",
+   "slot": "tap",
+   "seconds": 0.8
+  },
+  {
+   "id": "tap_2",
+   "slot": "tap",
+   "seconds": 0.8
+  },
+  {
+   "id": "tap_3",
+   "slot": "tap",
+   "seconds": 0.8
+  },
+  {
+   "id": "block_1",
+   "slot": "block",
+   "seconds": 0.23
+  },
+  {
+   "id": "block_2",
+   "slot": "block",
+   "seconds": 0.259
+  },
+  {
+   "id": "block_3",
+   "slot": "block",
+   "seconds": 0.187
+  },
+  {
+   "id": "piano_1",
+   "slot": "piano",
+   "seconds": 3.0,
+   "rootMidi": 59.81
+  },
+  {
+   "id": "piano_2",
+   "slot": "piano",
+   "seconds": 3.0,
+   "rootMidi": 59.81
+  },
+  {
+   "id": "piano_3",
+   "slot": "piano",
+   "seconds": 3.0,
+   "rootMidi": 59.83
+  },
+  {
+   "id": "strings_1",
+   "slot": "strings",
+   "seconds": 9.203,
+   "rootMidi": 60.04
+  },
+  {
+   "id": "strings_2",
+   "slot": "strings",
+   "seconds": 9.801,
+   "rootMidi": 59.95
+  },
+  {
+   "id": "strings_3",
+   "slot": "strings",
+   "seconds": 9.719,
+   "rootMidi": 60.03
+  },
+  {
+   "id": "cello_1",
+   "slot": "cello",
+   "seconds": 4.0,
+   "rootMidi": 47.84
+  },
+  {
+   "id": "cello_2",
+   "slot": "cello",
+   "seconds": 4.0,
+   "rootMidi": 47.71
+  },
+  {
+   "id": "cello_3",
+   "slot": "cello",
+   "seconds": 4.0,
+   "rootMidi": 59.93
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 36.02
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "seconds": 1.957,
+   "rootMidi": 36.04
+  },
+  {
+   "id": "celesta_1",
+   "slot": "celesta",
+   "seconds": 3.0,
+   "rootMidi": 84.24
+  },
+  {
+   "id": "celesta_2",
+   "slot": "celesta",
+   "seconds": 3.0,
+   "rootMidi": 84.08
+  },
+  {
+   "id": "celesta_3",
+   "slot": "celesta",
+   "seconds": 3.0,
+   "rootMidi": 79.24
+  },
+  {
+   "id": "room_1",
+   "slot": "room",
+   "seconds": 20.0
+  },
+  {
+   "id": "room_2",
+   "slot": "room",
+   "seconds": 20.0
+  }
+ ]
+}
