@@ -10,6 +10,10 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
     this.outLPtr = 0;
     this.outRPtr = 0;
     this.outCap = 0;
+    this.cachedMemBuf = null;
+    this.viewL = null;
+    this.viewR = null;
+    this.viewLen = 0;
     this.telemetryCounter = 0;
     this.port.onmessage = (event) => {
       void this.handleMessage(event.data);
@@ -218,13 +222,17 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
     this.ensureOutBuffers(frames);
     const rms = this.wasm.engine_render(this.outLPtr, this.outRPtr, frames);
     const mem = this.wasm.memory.buffer;
-    const viewL = new Float32Array(mem, this.outLPtr, frames);
-    const viewR = new Float32Array(mem, this.outRPtr, frames);
-    chL.set(viewL);
-    if (chR) chR.set(viewR);
+    if (mem !== this.cachedMemBuf || frames !== this.viewLen || !this.viewL || !this.viewR) {
+      this.cachedMemBuf = mem;
+      this.viewLen = frames;
+      this.viewL = new Float32Array(mem, this.outLPtr, frames);
+      this.viewR = new Float32Array(mem, this.outRPtr, frames);
+    }
+    chL.set(this.viewL);
+    if (chR) chR.set(this.viewR);
 
     this.telemetryCounter += frames;
-    if (this.telemetryCounter >= 6000) {
+    if (this.telemetryCounter >= 16000) {
       this.telemetryCounter = 0;
       const lo = this.wasm.engine_telemetry_lo() >>> 0;
       const hi = this.wasm.engine_telemetry_hi() >>> 0;
