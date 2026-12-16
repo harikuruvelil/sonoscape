@@ -15,6 +15,9 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
     this.viewR = null;
     this.viewLen = 0;
     this.telemetryCounter = 0;
+    this.telemetryCheckCounter = 0;
+    this.lastTelemetryLo = -1;
+    this.lastTelemetryHi = -1;
     this.port.onmessage = (event) => {
       void this.handleMessage(event.data);
     };
@@ -125,12 +128,24 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
         }
         case 'start_work':
           this.wasm.engine_start_work(msg.lengthSeconds >>> 0);
+          this.telemetryCounter = 0;
+          this.telemetryCheckCounter = 0;
+          this.lastTelemetryLo = -1;
+          this.lastTelemetryHi = -1;
           break;
         case 'start_adaptive_work':
           this.wasm.engine_start_adaptive_work();
+          this.telemetryCounter = 0;
+          this.telemetryCheckCounter = 0;
+          this.lastTelemetryLo = -1;
+          this.lastTelemetryHi = -1;
           break;
         case 'start_break':
           this.wasm.engine_start_break(msg.adaptive ? 1 : 0, msg.silent ? 1 : 0, msg.durationSeconds >>> 0);
+          this.telemetryCounter = 0;
+          this.telemetryCheckCounter = 0;
+          this.lastTelemetryLo = -1;
+          this.lastTelemetryHi = -1;
           break;
         case 'set_break_silent':
           this.wasm.engine_set_break_silent(msg.silent ? 1 : 0);
@@ -235,11 +250,18 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
     if (chR) chR.set(this.viewR);
 
     this.telemetryCounter += frames;
-    if (this.telemetryCounter >= 16000) {
-      this.telemetryCounter = 0;
+    this.telemetryCheckCounter += frames;
+    if (this.telemetryCheckCounter >= 1024 || this.telemetryCounter >= 16000) {
+      this.telemetryCheckCounter = 0;
       const lo = this.wasm.engine_telemetry_lo() >>> 0;
       const hi = this.wasm.engine_telemetry_hi() >>> 0;
-      this.port.postMessage({ type: 'telemetry', lo, hi, rms });
+      const changed = lo !== this.lastTelemetryLo || hi !== this.lastTelemetryHi;
+      if (changed || this.telemetryCounter >= 16000) {
+        this.telemetryCounter = 0;
+        this.lastTelemetryLo = lo;
+        this.lastTelemetryHi = hi;
+        this.port.postMessage({ type: 'telemetry', lo, hi, rms });
+      }
     }
     return true;
   }
