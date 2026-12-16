@@ -5,9 +5,9 @@
   "category": "focus",
   "science": "Intimate neo-classical felt piano articulation tuned for calm deep reading and writing",
   "kind": "musical",
-  "bpm": 72.0,
+  "bpm": 96.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 33,
+  "phrase_seconds": 30,
   "modulation_depth": 0.52,
   "focus_modulation": 0.88,
   "generative": "none",
@@ -24,10 +24,10 @@
         "worlds/kyoto_felt/stems/felt_piano_c.m4a"
       ],
       "variant_gains": [
-        0.914576,
-        0.9286301
+        0.9099888,
+        1.0628316
       ],
-      "loop_frames": 800000,
+      "loop_frames": 720000,
       "preroll_frames": 4800
     },
     {
@@ -40,9 +40,9 @@
         "worlds/kyoto_felt/stems/chamber_swell_b.m4a"
       ],
       "variant_gains": [
-        1.1109381
+        0.96416074
       ],
-      "loop_frames": 960000,
+      "loop_frames": 720000,
       "preroll_frames": 4800
     },
     {
@@ -53,7 +53,7 @@
       "url": "worlds/kyoto_felt/stems/felt_ground.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1120000,
+      "loop_frames": 720000,
       "preroll_frames": 4800
     },
     {
@@ -68,31 +68,31 @@
   "scene_gains": [
     [
       1,
-      1.0308573
+      1.0344524
     ],
     [
       3,
-      0.93005276
+      0.91485536
     ],
     [
       5,
-      0.9031243
+      0.79461664
     ],
     [
       7,
-      0.8311818
+      0.736542
     ],
     [
       9,
-      1.016793
+      1.0181949
     ],
     [
       11,
-      0.9195561
+      0.9034162
     ],
     [
       13,
-      0.8936222
+      0.78706443
     ]
   ]
 }

@@ -24,10 +24,10 @@
         "worlds/warm_synth/stems/pad_c.m4a"
       ],
       "variant_gains": [
-        0.9775359,
-        1.0038344
+        1.0184581,
+        1.0010247
       ],
-      "loop_frames": 1481143,
+      "loop_frames": 1316571,
       "preroll_frames": 4800
     },
     {
@@ -41,10 +41,10 @@
         "worlds/warm_synth/stems/sine_pulse_c.m4a"
       ],
       "variant_gains": [
-        0.99721706,
-        0.9976496
+        1.000757,
+        1.0007229
       ],
-      "loop_frames": 1152000,
+      "loop_frames": 1316571,
       "preroll_frames": 4800
     },
     {
@@ -58,10 +58,10 @@
         "worlds/warm_synth/stems/shimmer_pulse_c.m4a"
       ],
       "variant_gains": [
-        0.98555344,
-        0.9598947
+        0.94098467,
+        0.9469643
       ],
-      "loop_frames": 1152000,
+      "loop_frames": 1316571,
       "preroll_frames": 4800
     },
     {
@@ -72,7 +72,7 @@
       "url": "worlds/warm_synth/stems/pentatonic.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1810286,
+      "loop_frames": 1316571,
       "preroll_frames": 4800
     },
     {
@@ -87,47 +87,47 @@
   "scene_gains": [
     [
       1,
-      0.8137555
+      0.81404203
     ],
     [
       3,
-      0.6847032
+      0.6829406
     ],
     [
       5,
-      0.7223922
+      0.73691314
     ],
     [
       7,
-      0.62671256
+      0.6349985
     ],
     [
       9,
-      0.7857367
+      0.7850682
     ],
     [
       11,
-      0.6672514
+      0.6655653
     ],
     [
       13,
-      0.7040013
+      0.71517116
     ],
     [
       17,
-      0.8095882
+      0.8099436
     ],
     [
       19,
-      0.68217796
+      0.68053585
     ],
     [
       21,
-      0.71949285
+      0.73381144
     ],
     [
       25,
-      0.7819703
+      0.78127074
     ]
   ]
 }

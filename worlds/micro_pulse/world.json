@@ -7,7 +7,7 @@
   "kind": "musical",
   "bpm": 124.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 31,
+  "phrase_seconds": 35,
   "modulation_depth": 0.58,
   "focus_modulation": 0.94,
   "generative": "none",
@@ -24,15 +24,15 @@
         "worlds/micro_pulse/stems/micro_bed_c.m4a"
       ],
       "variant_gains": [
-        0.9759817,
-        0.9486598
+        0.865589,
+        0.8831928
       ],
-      "loop_frames": 1300645,
+      "loop_frames": 1486452,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -6.2,
+      "gain_db": -6.6,
       "looping": true,
       "energy": 1,
       "url": "worlds/micro_pulse/stems/micro_clicks.m4a",
@@ -41,10 +41,10 @@
         "worlds/micro_pulse/stems/micro_clicks_c.m4a"
       ],
       "variant_gains": [
-        0.6914855,
-        0.72515094
+        0.979442,
+        1.2838261
       ],
-      "loop_frames": 1021935,
+      "loop_frames": 1486452,
       "preroll_frames": 4800
     },
     {
@@ -55,7 +55,7 @@
       "url": "worlds/micro_pulse/stems/micro_sub.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1207742,
+      "loop_frames": 1486452,
       "preroll_frames": 4800
     },
     {
@@ -70,31 +70,31 @@
   "scene_gains": [
     [
       1,
-      1.0119592
+      1.1349558
     ],
     [
       3,
-      1.0055581
+      1.0805846
     ],
     [
       5,
-      0.9108011
+      0.8674448
     ],
     [
       7,
-      0.90608263
+      0.8427842
     ],
     [
       9,
-      1.004769
+      1.1253303
     ],
     [
       11,
-      0.998484
+      1.0721549
     ],
     [
       13,
-      0.9055293
+      0.86312574
     ]
   ]
 }

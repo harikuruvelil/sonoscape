@@ -7,7 +7,7 @@
   "kind": "musical",
   "bpm": 80.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 30,
+  "phrase_seconds": 36,
   "modulation_depth": 0.56,
   "focus_modulation": 0.95,
   "generative": "none",
@@ -24,15 +24,15 @@
         "worlds/ignition_pulse/stems/open_bed_c.m4a"
       ],
       "variant_gains": [
-        0.96609294,
-        0.9326061
+        1.089065,
+        1.0181128
       ],
-      "loop_frames": 1296000,
+      "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -5.0,
+      "gain_db": -5.8,
       "looping": true,
       "energy": 1,
       "url": "worlds/ignition_pulse/stems/motor_pulse.m4a",
@@ -41,21 +41,21 @@
         "worlds/ignition_pulse/stems/motor_pulse_c.m4a"
       ],
       "variant_gains": [
-        0.949248,
-        1.0102353
+        0.8625137,
+        0.893495
       ],
-      "loop_frames": 1008000,
+      "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
       "role": "ambience",
-      "gain_db": -6.8,
+      "gain_db": -7.2,
       "looping": true,
       "energy": 1,
       "url": "worlds/ignition_pulse/stems/sub_ground.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1584000,
+      "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
@@ -70,31 +70,31 @@
   "scene_gains": [
     [
       1,
-      0.86233765
+      0.7491218
     ],
     [
       3,
-      0.7698306
+      0.69037855
     ],
     [
       5,
-      0.7870515
+      0.52631027
     ],
     [
       7,
-      0.71905583
+      0.5037024
     ],
     [
       9,
-      0.85527056
+      0.7445916
     ],
     [
       11,
-      0.7647686
+      0.6868788
     ],
     [
       13,
-      0.7815846
+      0.5247373
     ]
   ]
 }

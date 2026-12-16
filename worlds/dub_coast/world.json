@@ -7,7 +7,7 @@
   "kind": "musical",
   "bpm": 122.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 32,
+  "phrase_seconds": 36,
   "modulation_depth": 0.56,
   "focus_modulation": 0.92,
   "generative": "none",
@@ -24,15 +24,15 @@
         "worlds/dub_coast/stems/dub_bed_c.m4a"
       ],
       "variant_gains": [
-        0.9647754,
-        0.98195255
+        0.9942047,
+        0.9684755
       ],
-      "loop_frames": 1321967,
+      "loop_frames": 1510820,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -6.2,
+      "gain_db": -6.6,
       "looping": true,
       "energy": 1,
       "url": "worlds/dub_coast/stems/dub_shimmer.m4a",
@@ -41,10 +41,10 @@
         "worlds/dub_coast/stems/dub_shimmer_c.m4a"
       ],
       "variant_gains": [
-        0.83229905,
-        0.85775083
+        1.0189875,
+        1.082087
       ],
-      "loop_frames": 1038689,
+      "loop_frames": 1510820,
       "preroll_frames": 4800
     },
     {
@@ -55,7 +55,7 @@
       "url": "worlds/dub_coast/stems/dub_sub.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1227541,
+      "loop_frames": 1510820,
       "preroll_frames": 4800
     },
     {
@@ -70,31 +70,31 @@
   "scene_gains": [
     [
       1,
-      1.1018134
+      1.0596778
     ],
     [
       3,
-      1.0349032
+      0.9823675
     ],
     [
       5,
-      0.98835856
+      0.8773235
     ],
     [
       7,
-      0.9392147
+      0.83370024
     ],
     [
       9,
-      1.0923313
+      1.0514671
     ],
     [
       11,
-      1.027097
+      0.9757445
     ],
     [
       13,
-      0.9814781
+      0.8726708
     ]
   ]
 }

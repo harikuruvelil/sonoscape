@@ -7,7 +7,7 @@
   "kind": "musical",
   "bpm": 120.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 32,
+  "phrase_seconds": 36,
   "modulation_depth": 0.54,
   "focus_modulation": 0.9,
   "generative": "none",
@@ -24,15 +24,15 @@
         "worlds/velvet_house/stems/velvet_bed_c.m4a"
       ],
       "variant_gains": [
-        0.88165617,
-        0.805126
+        0.96343523,
+        1.0210305
       ],
-      "loop_frames": 1344000,
+      "loop_frames": 1536000,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -6.0,
+      "gain_db": -6.4,
       "looping": true,
       "energy": 1,
       "url": "worlds/velvet_house/stems/velvet_chords.m4a",
@@ -41,10 +41,10 @@
         "worlds/velvet_house/stems/velvet_chords_c.m4a"
       ],
       "variant_gains": [
-        0.97766083,
-        0.8549142
+        0.9418033,
+        1.1552761
       ],
-      "loop_frames": 1056000,
+      "loop_frames": 1536000,
       "preroll_frames": 4800
     },
     {
@@ -55,7 +55,7 @@
       "url": "worlds/velvet_house/stems/velvet_sub.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1248000,
+      "loop_frames": 1536000,
       "preroll_frames": 4800
     },
     {
@@ -70,31 +70,31 @@
   "scene_gains": [
     [
       1,
-      1.1147507
+      0.9413317
     ],
     [
       3,
-      1.0455649
+      0.9170844
     ],
     [
       5,
-      0.99174035
+      0.76327187
     ],
     [
       7,
-      0.9420738
+      0.75209016
     ],
     [
       9,
-      1.103818
+      0.9412856
     ],
     [
       11,
-      1.0366468
+      0.91728157
     ],
     [
       13,
-      0.98419076
+      0.7651607
     ]
   ]
 }

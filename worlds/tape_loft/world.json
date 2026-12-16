@@ -3,12 +3,12 @@
   "name": "Tape Loft",
   "description": "Warm lo-fi Rhodes, muted jazz guitar chords, and soft tape groove.",
   "category": "focus",
-  "science": "Warm tape-saturated jazz-ambient voicings with steady pocket groove for relaxed concentration",
+  "science": "Warm tape-saturated jazz-ambient voicings with steady 75 BPM pocket groove for relaxed concentration",
   "kind": "musical",
-  "bpm": 76.0,
+  "bpm": 75.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 31,
-  "modulation_depth": 0.54,
+  "phrase_seconds": 38,
+  "modulation_depth": 0.52,
   "focus_modulation": 0.92,
   "generative": "none",
   "ear_rest_bed": false,
@@ -24,15 +24,15 @@
         "worlds/tape_loft/stems/loft_bed_c.m4a"
       ],
       "variant_gains": [
-        1.2168788,
-        0.988654
+        0.964972,
+        0.96130276
       ],
-      "loop_frames": 757895,
+      "loop_frames": 1228800,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -5.8,
+      "gain_db": -6.4,
       "looping": true,
       "energy": 1,
       "url": "worlds/tape_loft/stems/loft_pocket.m4a",
@@ -40,20 +40,20 @@
         "worlds/tape_loft/stems/loft_pocket_b.m4a"
       ],
       "variant_gains": [
-        1.1270142
+        0.8985693
       ],
-      "loop_frames": 909474,
+      "loop_frames": 1228800,
       "preroll_frames": 4800
     },
     {
       "role": "ambience",
-      "gain_db": -7.0,
+      "gain_db": -7.2,
       "looping": true,
       "energy": 1,
       "url": "worlds/tape_loft/stems/loft_bass.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1061053,
+      "loop_frames": 1228800,
       "preroll_frames": 4800
     },
     {
@@ -68,31 +68,31 @@
   "scene_gains": [
     [
       1,
-      1.1110674
+      1.1382296
     ],
     [
       3,
-      1.0340947
+      0.86435574
     ],
     [
       5,
-      0.9498185
+      0.92336076
     ],
     [
       7,
-      0.90386605
+      0.7459946
     ],
     [
       9,
-      1.0956911
+      1.1218019
     ],
     [
       11,
-      1.0213597
+      0.8618087
     ],
     [
       13,
-      0.9400254
+      0.9161674
     ]
   ]
 }

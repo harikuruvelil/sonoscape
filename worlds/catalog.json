@@ -74,9 +74,9 @@
     "name": "Tape Loft",
     "description": "Warm lo-fi Rhodes, muted jazz guitar chords, and soft tape groove.",
     "category": "focus",
-    "science": "Warm tape-saturated jazz-ambient voicings with steady pocket groove for relaxed concentration",
+    "science": "Warm tape-saturated jazz-ambient voicings with steady 75 BPM pocket groove for relaxed concentration",
     "kind": "musical",
-    "bpm": 76.0,
+    "bpm": 75.0,
     "worldFile": "worlds/tape_loft/world.json"
   },
   {
@@ -86,7 +86,7 @@
     "category": "focus",
     "science": "Intimate neo-classical felt piano articulation tuned for calm deep reading and writing",
     "kind": "musical",
-    "bpm": 72.0,
+    "bpm": 96.0,
     "worldFile": "worlds/kyoto_felt/world.json"
   },
   {

@@ -24,15 +24,15 @@
         "worlds/orbital_glass/stems/orbital_pad_c.m4a"
       ],
       "variant_gains": [
-        0.9468094,
-        0.9626885
+        0.9475574,
+        0.9535465
       ],
       "loop_frames": 677647,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -5.6,
+      "gain_db": -5.8,
       "looping": true,
       "energy": 1,
       "url": "worlds/orbital_glass/stems/glass_shimmer.m4a",
@@ -40,9 +40,9 @@
         "worlds/orbital_glass/stems/glass_shimmer_b.m4a"
       ],
       "variant_gains": [
-        0.80692714
+        1.3238683
       ],
-      "loop_frames": 847059,
+      "loop_frames": 677647,
       "preroll_frames": 4800
     },
     {
@@ -53,7 +53,7 @@
       "url": "worlds/orbital_glass/stems/orbital_sub.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1185882,
+      "loop_frames": 677647,
       "preroll_frames": 4800
     },
     {
@@ -68,31 +68,31 @@
   "scene_gains": [
     [
       1,
-      0.88980484
+      0.88760275
     ],
     [
       3,
-      0.8333358
+      0.79160523
     ],
     [
       5,
-      0.8027419
+      0.6858693
     ],
     [
       7,
-      0.76041716
+      0.63731617
     ],
     [
       9,
-      0.8813246
+      0.8796768
     ],
     [
       11,
-      0.82657194
+      0.786
     ],
     [
       13,
-      0.79670554
+      0.68223965
     ]
   ]
 }

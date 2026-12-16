@@ -7,7 +7,7 @@
   "kind": "musical",
   "bpm": 78.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 31,
+  "phrase_seconds": 36,
   "modulation_depth": 0.54,
   "focus_modulation": 0.9,
   "generative": "none",
@@ -24,15 +24,15 @@
         "worlds/cedar_guitar/stems/nylon_bed_c.m4a"
       ],
       "variant_gains": [
-        1.1408874,
-        1.1287385
+        0.9986774,
+        1.0406405
       ],
-      "loop_frames": 738462,
+      "loop_frames": 1181538,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -6.2,
+      "gain_db": -6.4,
       "looping": true,
       "energy": 1,
       "url": "worlds/cedar_guitar/stems/guitar_echo.m4a",
@@ -40,9 +40,9 @@
         "worlds/cedar_guitar/stems/guitar_echo_b.m4a"
       ],
       "variant_gains": [
-        1.0835638
+        0.9627705
       ],
-      "loop_frames": 886154,
+      "loop_frames": 1181538,
       "preroll_frames": 4800
     },
     {
@@ -53,7 +53,7 @@
       "url": "worlds/cedar_guitar/stems/cedar_low.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1033846,
+      "loop_frames": 1181538,
       "preroll_frames": 4800
     },
     {
@@ -68,31 +68,31 @@
   "scene_gains": [
     [
       1,
-      0.8032381
+      0.85043955
     ],
     [
       3,
-      0.7288574
+      0.7988509
     ],
     [
       5,
-      0.7396193
+      0.6566832
     ],
     [
       7,
-      0.68173486
+      0.6314581
     ],
     [
       9,
-      0.7972558
+      0.8426504
     ],
     [
       11,
-      0.7243646
+      0.79240525
     ],
     [
       13,
-      0.7350224
+      0.65302193
     ]
   ]
 }

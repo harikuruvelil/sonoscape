@@ -7,7 +7,7 @@
   "kind": "musical",
   "bpm": 112.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 30,
+  "phrase_seconds": 34,
   "modulation_depth": 0.58,
   "focus_modulation": 0.96,
   "generative": "none",
@@ -24,15 +24,15 @@
         "worlds/kinetic_flow/stems/flow_bed_c.m4a"
       ],
       "variant_gains": [
-        1.1763543,
-        1.1376511
+        1.0938332,
+        1.0490975
       ],
       "loop_frames": 822857,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -5.5,
+      "gain_db": -6.0,
       "looping": true,
       "energy": 1,
       "url": "worlds/kinetic_flow/stems/flow_pulse.m4a",
@@ -40,20 +40,20 @@
         "worlds/kinetic_flow/stems/flow_pulse_b.m4a"
       ],
       "variant_gains": [
-        1.1954327
+        0.82425845
       ],
-      "loop_frames": 720000,
+      "loop_frames": 822857,
       "preroll_frames": 4800
     },
     {
       "role": "ambience",
-      "gain_db": -7.2,
+      "gain_db": -7.5,
       "looping": true,
       "energy": 1,
       "url": "worlds/kinetic_flow/stems/flow_sub.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 925714,
+      "loop_frames": 822857,
       "preroll_frames": 4800
     },
     {
@@ -68,31 +68,31 @@
   "scene_gains": [
     [
       1,
-      1.3213116
+      1.3207006
     ],
     [
       3,
-      1.2184209
+      1.2300423
     ],
     [
       5,
-      1.0793682
+      0.8904884
     ],
     [
       7,
-      1.0241739
+      0.85968494
     ],
     [
       9,
-      1.3024834
+      1.3017206
     ],
     [
       11,
-      1.2037486
+      1.214696
     ],
     [
       13,
-      1.0689933
+      0.8845514
     ]
   ]
 }

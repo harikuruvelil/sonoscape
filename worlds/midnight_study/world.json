@@ -7,7 +7,7 @@
   "kind": "musical",
   "bpm": 80.0,
   "target_lufs": -23.0,
-  "phrase_seconds": 34,
+  "phrase_seconds": 36,
   "modulation_depth": 0.55,
   "focus_modulation": 0.9,
   "generative": "none",
@@ -24,15 +24,15 @@
         "worlds/midnight_study/stems/rhodes_bed_c.m4a"
       ],
       "variant_gains": [
-        0.9148813,
-        0.939944
+        0.94461226,
+        0.9765048
       ],
-      "loop_frames": 1440000,
+      "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
       "role": "pulse",
-      "gain_db": -5.2,
+      "gain_db": -5.6,
       "looping": true,
       "energy": 1,
       "url": "worlds/midnight_study/stems/brush_pulse.m4a",
@@ -41,21 +41,21 @@
         "worlds/midnight_study/stems/brush_pulse_c.m4a"
       ],
       "variant_gains": [
-        0.9975046,
-        1.0188831
+        1.0546039,
+        0.9303405
       ],
       "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
       "role": "ambience",
-      "gain_db": -6.5,
+      "gain_db": -7.0,
       "looping": true,
       "energy": 1,
       "url": "worlds/midnight_study/stems/warm_bass.m4a",
       "variants": [],
       "variant_gains": [],
-      "loop_frames": 1296000,
+      "loop_frames": 1152000,
       "preroll_frames": 4800
     },
     {
@@ -78,47 +78,47 @@
   "scene_gains": [
     [
       1,
-      1.2215987
+      1.2088854
     ],
     [
       3,
-      1.1161141
+      1.0986499
     ],
     [
       5,
-      1.0003171
+      0.9169116
     ],
     [
       7,
-      0.9368156
+      0.8653549
     ],
     [
       9,
-      1.2165539
+      1.2095727
     ],
     [
       11,
-      1.1088529
+      1.1019136
     ],
     [
       13,
-      0.985058
+      0.9117804
     ],
     [
       17,
-      1.2194085
+      1.2074345
     ],
     [
       19,
-      1.1114396
+      1.101098
     ],
     [
       21,
-      0.990929
+      0.91420734
     ],
     [
       25,
-      1.2012559
+      1.1916063
     ]
   ]
 }
