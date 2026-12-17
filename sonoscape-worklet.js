@@ -133,6 +133,9 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
           this.lastTelemetryLo = -1;
           this.lastTelemetryHi = -1;
           break;
+        case 'set_work_length':
+          this.wasm.engine_set_work_length(msg.lengthSeconds >>> 0);
+          break;
         case 'start_adaptive_work':
           this.wasm.engine_start_adaptive_work();
           this.telemetryCounter = 0;
@@ -200,6 +203,9 @@ class SonoscapeWorkletProcessor extends AudioWorkletProcessor {
           break;
         case 'start_ear_rest':
           this.wasm.engine_start_ear_rest(msg.bedMode ?? -1);
+          break;
+        case 'end_ear_rest':
+          this.wasm.engine_end_ear_rest();
           break;
         case 'set_adaptive_sound':
           this.wasm.engine_set_adaptive_sound(
