@@ -105,7 +105,7 @@
   {
    "id": "cajon_1",
    "slot": "cajon",
-   "seconds": 0.896
+   "seconds": 0.9
   },
   {
    "id": "cajon_2",
@@ -120,17 +120,17 @@
   {
    "id": "slap_1",
    "slot": "slap",
-   "seconds": 0.403
+   "seconds": 0.473
   },
   {
    "id": "slap_2",
    "slot": "slap",
-   "seconds": 0.548
+   "seconds": 0.577
   },
   {
    "id": "slap_3",
    "slot": "slap",
-   "seconds": 0.8
+   "seconds": 0.467
   },
   {
    "id": "shaker_1",
@@ -151,73 +151,73 @@
    "id": "nylon_1",
    "slot": "nylon",
    "seconds": 2.5,
-   "rootMidi": 60.24
+   "rootMidi": 60.19
   },
   {
    "id": "nylon_2",
    "slot": "nylon",
    "seconds": 2.5,
-   "rootMidi": 60.31
+   "rootMidi": 60.14
   },
   {
    "id": "nylon_3",
    "slot": "nylon",
    "seconds": 2.5,
-   "rootMidi": 60.23
+   "rootMidi": 48.22
   },
   {
    "id": "bass_1",
    "slot": "bass",
-   "seconds": 1.876,
-   "rootMidi": 48.42
+   "seconds": 1.945,
+   "rootMidi": 48.01
   },
   {
    "id": "bass_2",
    "slot": "bass",
-   "seconds": 1.951,
-   "rootMidi": 48.4
+   "seconds": 1.986,
+   "rootMidi": 48.03
   },
   {
    "id": "bass_3",
    "slot": "bass",
-   "seconds": 1.969,
-   "rootMidi": 48.5
+   "seconds": 1.931,
+   "rootMidi": 48.03
   },
   {
    "id": "strings_1",
    "slot": "strings",
-   "seconds": 9.946,
+   "seconds": 9.919,
    "rootMidi": 60.09
   },
   {
    "id": "strings_2",
    "slot": "strings",
-   "seconds": 9.975,
-   "rootMidi": 60.07
+   "seconds": 9.304,
+   "rootMidi": 60.08
   },
   {
    "id": "strings_3",
    "slot": "strings",
-   "seconds": 9.96,
-   "rootMidi": 60.14
+   "seconds": 10.0,
+   "rootMidi": 60.1
   },
   {
    "id": "glock_1",
    "slot": "glock",
-   "seconds": 2.599,
-   "rootMidi": 96.19
+   "seconds": 2.257,
+   "rootMidi": 96.04
   },
   {
    "id": "glock_2",
    "slot": "glock",
-   "seconds": 2.609,
-   "rootMidi": 96.15
+   "seconds": 2.18,
+   "rootMidi": 96.05
   },
   {
    "id": "glock_3",
    "slot": "glock",
-   "seconds": 2.53,
-   "rootMidi": 96.07
+   "seconds": 2.446,
+   "rootMidi": 96.08
   },
   {
    "id": "room_1",

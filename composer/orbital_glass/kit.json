@@ -39,7 +39,9 @@
    "kind": "bass",
    "pitched": true,
    "sounds": [
-    "sub_1"
+    "sub_1",
+    "sub_2",
+    "sub_3"
    ],
    "range": [
     33,
@@ -79,7 +81,9 @@
    "kind": "bell",
    "pitched": true,
    "sounds": [
-    "bell_1"
+    "bell_1",
+    "bell_2",
+    "bell_3"
    ],
    "range": [
     60,
@@ -91,7 +95,9 @@
    "kind": "keys",
    "pitched": true,
    "sounds": [
-    "keys_1"
+    "keys_1",
+    "keys_2",
+    "keys_3"
    ],
    "range": [
     52,
@@ -123,7 +129,7 @@
   {
    "id": "thud_3",
    "slot": "thud",
-   "seconds": 0.9
+   "seconds": 0.871
   },
   {
    "id": "tap_1",
@@ -133,7 +139,7 @@
   {
    "id": "tap_2",
    "slot": "tap",
-   "seconds": 0.472
+   "seconds": 0.8
   },
   {
    "id": "tap_3",
@@ -159,55 +165,91 @@
    "id": "sub_1",
    "slot": "sub",
    "seconds": 2.0,
-   "rootMidi": 23.96
+   "rootMidi": 35.98
+  },
+  {
+   "id": "sub_2",
+   "slot": "sub",
+   "seconds": 2.0,
+   "rootMidi": 35.98
+  },
+  {
+   "id": "sub_3",
+   "slot": "sub",
+   "seconds": 2.0,
+   "rootMidi": 36.04
   },
   {
    "id": "pad_1",
    "slot": "pad",
-   "seconds": 8.476,
-   "rootMidi": 60.09
+   "seconds": 8.386,
+   "rootMidi": 60.0
   },
   {
    "id": "pad_2",
    "slot": "pad",
-   "seconds": 8.816,
-   "rootMidi": 59.9
+   "seconds": 8.077,
+   "rootMidi": 60.0
   },
   {
    "id": "pad_3",
    "slot": "pad",
-   "seconds": 8.556,
-   "rootMidi": 72.06
+   "seconds": 7.88,
+   "rootMidi": 59.99
   },
   {
    "id": "glass_1",
    "slot": "glass",
-   "seconds": 2.787,
-   "rootMidi": 72.06
+   "seconds": 2.757,
+   "rootMidi": 72.0
   },
   {
    "id": "glass_2",
    "slot": "glass",
-   "seconds": 3.746,
-   "rootMidi": 72.01
+   "seconds": 3.467,
+   "rootMidi": 72.02
   },
   {
    "id": "glass_3",
    "slot": "glass",
-   "seconds": 3.665,
-   "rootMidi": 71.82
+   "seconds": 2.287,
+   "rootMidi": 71.98
   },
   {
    "id": "bell_1",
    "slot": "bell",
-   "seconds": 2.995,
-   "rootMidi": 84.11
+   "seconds": 2.393,
+   "rootMidi": 72.01
+  },
+  {
+   "id": "bell_2",
+   "slot": "bell",
+   "seconds": 2.656,
+   "rootMidi": 60.01
+  },
+  {
+   "id": "bell_3",
+   "slot": "bell",
+   "seconds": 2.499,
+   "rootMidi": 72.03
   },
   {
    "id": "keys_1",
    "slot": "keys",
    "seconds": 3.0,
-   "rootMidi": 59.78
+   "rootMidi": 59.97
+  },
+  {
+   "id": "keys_2",
+   "slot": "keys",
+   "seconds": 3.0,
+   "rootMidi": 59.97
+  },
+  {
+   "id": "keys_3",
+   "slot": "keys",
+   "seconds": 3.0,
+   "rootMidi": 59.99
   },
   {
    "id": "shimmer_1",

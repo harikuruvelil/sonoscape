@@ -20,8 +20,7 @@
    "pitched": false,
    "sounds": [
     "rim_1",
-    "rim_2",
-    "rim_3"
+    "rim_2"
    ]
   },
   {
@@ -111,47 +110,42 @@
   {
    "id": "kick_1",
    "slot": "kick",
-   "seconds": 0.727
+   "seconds": 0.9
   },
   {
    "id": "kick_2",
    "slot": "kick",
-   "seconds": 0.496
+   "seconds": 0.9
   },
   {
    "id": "kick_3",
    "slot": "kick",
-   "seconds": 0.237
+   "seconds": 0.809
   },
   {
    "id": "rim_1",
    "slot": "rim",
-   "seconds": 0.291
+   "seconds": 0.5
   },
   {
    "id": "rim_2",
    "slot": "rim",
-   "seconds": 0.306
-  },
-  {
-   "id": "rim_3",
-   "slot": "rim",
-   "seconds": 0.329
+   "seconds": 0.5
   },
   {
    "id": "hat_1",
    "slot": "hat",
-   "seconds": 0.125
+   "seconds": 0.45
   },
   {
    "id": "hat_2",
    "slot": "hat",
-   "seconds": 0.168
+   "seconds": 0.45
   },
   {
    "id": "hat_3",
    "slot": "hat",
-   "seconds": 0.408
+   "seconds": 0.45
   },
   {
    "id": "shaker_1",
@@ -171,71 +165,71 @@
   {
    "id": "tick_1",
    "slot": "tick",
-   "seconds": 0.15
+   "seconds": 0.8
   },
   {
    "id": "tick_2",
    "slot": "tick",
-   "seconds": 0.175
+   "seconds": 0.8
   },
   {
    "id": "tick_3",
    "slot": "tick",
-   "seconds": 0.219
+   "seconds": 0.8
   },
   {
    "id": "bass_1",
    "slot": "bass",
    "seconds": 2.0,
-   "rootMidi": 36.13
+   "rootMidi": 36.0
   },
   {
    "id": "bass_2",
    "slot": "bass",
-   "seconds": 1.941,
-   "rootMidi": 36.12
+   "seconds": 2.0,
+   "rootMidi": 35.96
   },
   {
    "id": "bass_3",
    "slot": "bass",
-   "seconds": 1.865,
-   "rootMidi": 35.99
+   "seconds": 2.0,
+   "rootMidi": 35.97
   },
   {
    "id": "stab_1",
    "slot": "stab",
-   "seconds": 1.683,
-   "rootMidi": 47.99
+   "seconds": 1.989,
+   "rootMidi": 60.0
   },
   {
    "id": "stab_2",
    "slot": "stab",
-   "seconds": 1.698,
-   "rootMidi": 48.05
+   "seconds": 2.0,
+   "rootMidi": 60.0
   },
   {
    "id": "stab_3",
    "slot": "stab",
-   "seconds": 1.937,
-   "rootMidi": 60.1
+   "seconds": 2.0,
+   "rootMidi": 60.0
   },
   {
    "id": "pad_1",
    "slot": "pad",
-   "seconds": 8.56,
-   "rootMidi": 59.98
+   "seconds": 8.028,
+   "rootMidi": 59.96
   },
   {
    "id": "pad_2",
    "slot": "pad",
-   "seconds": 9.167,
-   "rootMidi": 47.98
+   "seconds": 8.166,
+   "rootMidi": 47.96
   },
   {
    "id": "pad_3",
    "slot": "pad",
-   "seconds": 8.817,
-   "rootMidi": 47.93
+   "seconds": 8.33,
+   "rootMidi": 48.01
   },
   {
    "id": "air_1",

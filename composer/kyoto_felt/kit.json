@@ -9,9 +9,7 @@
    "kind": "perc",
    "pitched": false,
    "sounds": [
-    "tap_1",
-    "tap_2",
-    "tap_3"
+    "tap_1"
    ]
   },
   {
@@ -72,7 +70,8 @@
    "pitched": true,
    "sounds": [
     "bass_1",
-    "bass_2"
+    "bass_2",
+    "bass_3"
    ],
    "range": [
     31,
@@ -111,16 +110,6 @@
    "seconds": 0.8
   },
   {
-   "id": "tap_2",
-   "slot": "tap",
-   "seconds": 0.8
-  },
-  {
-   "id": "tap_3",
-   "slot": "tap",
-   "seconds": 0.8
-  },
-  {
    "id": "block_1",
    "slot": "block",
    "seconds": 0.23
@@ -139,85 +128,91 @@
    "id": "piano_1",
    "slot": "piano",
    "seconds": 3.0,
-   "rootMidi": 59.81
+   "rootMidi": 59.82
   },
   {
    "id": "piano_2",
    "slot": "piano",
    "seconds": 3.0,
-   "rootMidi": 59.81
+   "rootMidi": 47.99
   },
   {
    "id": "piano_3",
    "slot": "piano",
    "seconds": 3.0,
-   "rootMidi": 59.83
+   "rootMidi": 59.65
   },
   {
    "id": "strings_1",
    "slot": "strings",
-   "seconds": 9.203,
-   "rootMidi": 60.04
+   "seconds": 9.991,
+   "rootMidi": 59.93
   },
   {
    "id": "strings_2",
    "slot": "strings",
-   "seconds": 9.801,
-   "rootMidi": 59.95
+   "seconds": 9.847,
+   "rootMidi": 59.89
   },
   {
    "id": "strings_3",
    "slot": "strings",
-   "seconds": 9.719,
-   "rootMidi": 60.03
+   "seconds": 9.918,
+   "rootMidi": 60.0
   },
   {
    "id": "cello_1",
    "slot": "cello",
    "seconds": 4.0,
-   "rootMidi": 47.84
+   "rootMidi": 47.77
   },
   {
    "id": "cello_2",
    "slot": "cello",
    "seconds": 4.0,
-   "rootMidi": 47.71
+   "rootMidi": 47.82
   },
   {
    "id": "cello_3",
    "slot": "cello",
    "seconds": 4.0,
-   "rootMidi": 59.93
+   "rootMidi": 48.02
   },
   {
    "id": "bass_1",
    "slot": "bass",
    "seconds": 2.0,
-   "rootMidi": 36.02
+   "rootMidi": 36.05
   },
   {
    "id": "bass_2",
    "slot": "bass",
-   "seconds": 1.957,
-   "rootMidi": 36.04
+   "seconds": 2.0,
+   "rootMidi": 35.94
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "seconds": 2.0,
+   "rootMidi": 35.96
   },
   {
    "id": "celesta_1",
    "slot": "celesta",
    "seconds": 3.0,
-   "rootMidi": 84.24
+   "rootMidi": 83.75
   },
   {
    "id": "celesta_2",
    "slot": "celesta",
    "seconds": 3.0,
-   "rootMidi": 84.08
+   "rootMidi": 83.73
   },
   {
    "id": "celesta_3",
    "slot": "celesta",
    "seconds": 3.0,
-   "rootMidi": 79.24
+   "rootMidi": 83.72
   },
   {
    "id": "room_1",

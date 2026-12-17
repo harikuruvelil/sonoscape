@@ -30,8 +30,7 @@
    "pitched": false,
    "sounds": [
     "hat_1",
-    "hat_2",
-    "hat_3"
+    "hat_2"
    ]
   },
   {
@@ -111,47 +110,42 @@
   {
    "id": "kick_1",
    "slot": "kick",
-   "seconds": 0.408
+   "seconds": 0.298
   },
   {
    "id": "kick_2",
    "slot": "kick",
-   "seconds": 0.482
+   "seconds": 0.379
   },
   {
    "id": "kick_3",
    "slot": "kick",
-   "seconds": 0.716
+   "seconds": 0.294
   },
   {
    "id": "click_1",
    "slot": "click",
-   "seconds": 0.108
+   "seconds": 0.163
   },
   {
    "id": "click_2",
    "slot": "click",
-   "seconds": 0.073
+   "seconds": 0.087
   },
   {
    "id": "click_3",
    "slot": "click",
-   "seconds": 0.091
+   "seconds": 0.5
   },
   {
    "id": "hat_1",
    "slot": "hat",
-   "seconds": 0.45
+   "seconds": 0.085
   },
   {
    "id": "hat_2",
    "slot": "hat",
-   "seconds": 0.169
-  },
-  {
-   "id": "hat_3",
-   "slot": "hat",
-   "seconds": 0.175
+   "seconds": 0.09
   },
   {
    "id": "blip_1",
@@ -171,71 +165,71 @@
   {
    "id": "shaker_1",
    "slot": "shaker",
-   "seconds": 0.287
+   "seconds": 0.45
   },
   {
    "id": "shaker_2",
    "slot": "shaker",
-   "seconds": 0.208
+   "seconds": 0.45
   },
   {
    "id": "shaker_3",
    "slot": "shaker",
-   "seconds": 0.301
+   "seconds": 0.45
   },
   {
    "id": "bass_1",
    "slot": "bass",
-   "seconds": 1.219,
-   "rootMidi": 36.21
+   "seconds": 1.898,
+   "rootMidi": 36.02
   },
   {
    "id": "bass_2",
    "slot": "bass",
-   "seconds": 1.725,
-   "rootMidi": 36.48
+   "seconds": 1.825,
+   "rootMidi": 36.06
   },
   {
    "id": "bass_3",
    "slot": "bass",
-   "seconds": 1.296,
-   "rootMidi": 36.28
+   "seconds": 1.971,
+   "rootMidi": 35.98
   },
   {
    "id": "blipsynth_1",
    "slot": "blipsynth",
-   "seconds": 0.8,
-   "rootMidi": 48.16
+   "seconds": 1.84,
+   "rootMidi": 60.01
   },
   {
    "id": "blipsynth_2",
    "slot": "blipsynth",
-   "seconds": 0.62,
-   "rootMidi": 48.25
+   "seconds": 1.595,
+   "rootMidi": 60.03
   },
   {
    "id": "blipsynth_3",
    "slot": "blipsynth",
-   "seconds": 1.102,
-   "rootMidi": 48.24
+   "seconds": 0.272,
+   "rootMidi": 72.02
   },
   {
    "id": "pad_1",
    "slot": "pad",
-   "seconds": 8.469,
-   "rootMidi": 59.99
+   "seconds": 8.042,
+   "rootMidi": 59.98
   },
   {
    "id": "pad_2",
    "slot": "pad",
-   "seconds": 8.183,
-   "rootMidi": 59.97
+   "seconds": 8.392,
+   "rootMidi": 60.01
   },
   {
    "id": "pad_3",
    "slot": "pad",
-   "seconds": 7.423,
-   "rootMidi": 59.94
+   "seconds": 9.054,
+   "rootMidi": 60.03
   },
   {
    "id": "air_1",

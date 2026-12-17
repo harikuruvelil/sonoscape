@@ -104,102 +104,102 @@
   {
    "id": "heart_2",
    "slot": "heart",
-   "seconds": 0.9
+   "seconds": 0.746
   },
   {
    "id": "heart_3",
    "slot": "heart",
-   "seconds": 0.9
+   "seconds": 0.648
   },
   {
    "id": "cello_1",
    "slot": "cello",
    "seconds": 4.0,
-   "rootMidi": 59.87
+   "rootMidi": 48.12
   },
   {
    "id": "cello_2",
    "slot": "cello",
    "seconds": 4.0,
-   "rootMidi": 59.99
+   "rootMidi": 48.07
   },
   {
    "id": "cello_3",
    "slot": "cello",
    "seconds": 4.0,
-   "rootMidi": 59.99
+   "rootMidi": 48.03
   },
   {
    "id": "viola_1",
    "slot": "viola",
-   "seconds": 7.014,
-   "rootMidi": 60.1
+   "seconds": 9.835,
+   "rootMidi": 60.09
   },
   {
    "id": "viola_2",
    "slot": "viola",
-   "seconds": 9.259,
-   "rootMidi": 60.05
+   "seconds": 9.501,
+   "rootMidi": 59.9
   },
   {
    "id": "viola_3",
    "slot": "viola",
-   "seconds": 8.931,
-   "rootMidi": 60.16
+   "seconds": 9.586,
+   "rootMidi": 60.1
   },
   {
    "id": "piano_1",
    "slot": "piano",
    "seconds": 3.0,
-   "rootMidi": 72.15
+   "rootMidi": 59.8
   },
   {
    "id": "piano_2",
    "slot": "piano",
    "seconds": 3.0,
-   "rootMidi": 72.18
+   "rootMidi": 59.78
   },
   {
    "id": "piano_3",
    "slot": "piano",
    "seconds": 3.0,
-   "rootMidi": 72.12
+   "rootMidi": 59.82
   },
   {
    "id": "contra_1",
    "slot": "contra",
    "seconds": 2.0,
-   "rootMidi": 36.19
+   "rootMidi": 36.01
   },
   {
    "id": "contra_2",
    "slot": "contra",
    "seconds": 2.0,
-   "rootMidi": 36.22
+   "rootMidi": 36.0
   },
   {
    "id": "contra_3",
    "slot": "contra",
    "seconds": 2.0,
-   "rootMidi": 36.16
+   "rootMidi": 36.05
   },
   {
    "id": "bowl_1",
    "slot": "bowl",
    "seconds": 4.0,
-   "rootMidi": 60.61
+   "rootMidi": 60.16
   },
   {
    "id": "bowl_2",
    "slot": "bowl",
    "seconds": 4.0,
-   "rootMidi": 60.23
+   "rootMidi": 60.77
   },
   {
    "id": "bowl_3",
    "slot": "bowl",
    "seconds": 4.0,
-   "rootMidi": 72.0
+   "rootMidi": 60.0
   },
   {
    "id": "swell_1",

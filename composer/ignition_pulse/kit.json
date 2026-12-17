@@ -20,7 +20,8 @@
    "pitched": false,
    "sounds": [
     "block_1",
-    "block_2"
+    "block_2",
+    "block_3"
    ]
   },
   {
@@ -38,9 +39,7 @@
    "kind": "pluck",
    "pitched": true,
    "sounds": [
-    "marimba_1",
-    "marimba_2",
-    "marimba_3"
+    "marimba_1"
    ],
    "range": [
     48,
@@ -66,7 +65,9 @@
    "kind": "lead",
    "pitched": true,
    "sounds": [
-    "kalimba_1"
+    "kalimba_1",
+    "kalimba_2",
+    "kalimba_3"
    ],
    "range": [
     60,
@@ -116,17 +117,17 @@
   {
    "id": "frame_1",
    "slot": "frame",
-   "seconds": 0.9
+   "seconds": 0.858
   },
   {
    "id": "frame_2",
    "slot": "frame",
-   "seconds": 0.9
+   "seconds": 0.891
   },
   {
    "id": "frame_3",
    "slot": "frame",
-   "seconds": 0.884
+   "seconds": 0.9
   },
   {
    "id": "block_1",
@@ -139,97 +140,102 @@
    "seconds": 0.5
   },
   {
+   "id": "block_3",
+   "slot": "block",
+   "seconds": 0.5
+  },
+  {
    "id": "shaker_1",
    "slot": "shaker",
-   "seconds": 0.398
+   "seconds": 0.361
   },
   {
    "id": "shaker_2",
    "slot": "shaker",
-   "seconds": 0.339
+   "seconds": 0.408
   },
   {
    "id": "shaker_3",
    "slot": "shaker",
-   "seconds": 0.45
+   "seconds": 0.39
   },
   {
    "id": "marimba_1",
    "slot": "marimba",
-   "seconds": 1.455,
-   "rootMidi": 60.12
-  },
-  {
-   "id": "marimba_2",
-   "slot": "marimba",
-   "seconds": 1.589,
-   "rootMidi": 60.18
-  },
-  {
-   "id": "marimba_3",
-   "slot": "marimba",
-   "seconds": 1.457,
-   "rootMidi": 60.14
+   "seconds": 1.563,
+   "rootMidi": 60.11
   },
   {
    "id": "vibes_1",
    "slot": "vibes",
-   "seconds": 2.671,
-   "rootMidi": 60.03
+   "seconds": 2.205,
+   "rootMidi": 60.04
   },
   {
    "id": "vibes_2",
    "slot": "vibes",
-   "seconds": 2.577,
-   "rootMidi": 60.04
+   "seconds": 2.651,
+   "rootMidi": 60.06
   },
   {
    "id": "vibes_3",
    "slot": "vibes",
-   "seconds": 2.457,
-   "rootMidi": 60.04
+   "seconds": 2.695,
+   "rootMidi": 60.07
   },
   {
    "id": "kalimba_1",
    "slot": "kalimba",
-   "seconds": 1.959,
-   "rootMidi": 59.13
+   "seconds": 1.742,
+   "rootMidi": 71.22
+  },
+  {
+   "id": "kalimba_2",
+   "slot": "kalimba",
+   "seconds": 1.724,
+   "rootMidi": 71.11
+  },
+  {
+   "id": "kalimba_3",
+   "slot": "kalimba",
+   "seconds": 1.667,
+   "rootMidi": 71.13
   },
   {
    "id": "bass_1",
-   "slot": "bass",
-   "seconds": 1.804,
-   "rootMidi": 48.23
-  },
-  {
-   "id": "bass_2",
    "slot": "bass",
    "seconds": 1.291,
    "rootMidi": 48.13
   },
   {
+   "id": "bass_2",
+   "slot": "bass",
+   "seconds": 1.804,
+   "rootMidi": 48.23
+  },
+  {
    "id": "bass_3",
    "slot": "bass",
-   "seconds": 1.876,
-   "rootMidi": 48.18
+   "seconds": 1.886,
+   "rootMidi": 48.1
   },
   {
    "id": "wash_1",
    "slot": "wash",
-   "seconds": 9.559,
-   "rootMidi": 60.15
+   "seconds": 9.973,
+   "rootMidi": 60.07
   },
   {
    "id": "wash_2",
    "slot": "wash",
-   "seconds": 9.615,
-   "rootMidi": 60.17
+   "seconds": 9.965,
+   "rootMidi": 60.08
   },
   {
    "id": "wash_3",
    "slot": "wash",
-   "seconds": 9.664,
-   "rootMidi": 60.14
+   "seconds": 9.88,
+   "rootMidi": 60.09
   },
   {
    "id": "air_1",

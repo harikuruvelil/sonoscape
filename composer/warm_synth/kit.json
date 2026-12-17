@@ -105,17 +105,17 @@
   {
    "id": "kick_1",
    "slot": "kick",
-   "seconds": 0.505
+   "seconds": 0.9
   },
   {
    "id": "kick_2",
    "slot": "kick",
-   "seconds": 0.46
+   "seconds": 0.9
   },
   {
    "id": "kick_3",
    "slot": "kick",
-   "seconds": 0.386
+   "seconds": 0.9
   },
   {
    "id": "snare_1",
@@ -135,7 +135,7 @@
   {
    "id": "hat_1",
    "slot": "hat",
-   "seconds": 0.239
+   "seconds": 0.45
   },
   {
    "id": "hat_2",
@@ -163,60 +163,60 @@
    "id": "bass_3",
    "slot": "bass",
    "seconds": 2.0,
-   "rootMidi": 36.18
+   "rootMidi": 36.15
   },
   {
    "id": "poly_1",
    "slot": "poly",
    "seconds": 3.0,
-   "rootMidi": 59.81
+   "rootMidi": 60.0
   },
   {
    "id": "poly_2",
    "slot": "poly",
    "seconds": 3.0,
-   "rootMidi": 59.83
+   "rootMidi": 59.99
   },
   {
    "id": "poly_3",
    "slot": "poly",
    "seconds": 3.0,
-   "rootMidi": 59.83
+   "rootMidi": 59.97
   },
   {
    "id": "pad_1",
    "slot": "pad",
-   "seconds": 8.927,
-   "rootMidi": 59.91
+   "seconds": 10.0,
+   "rootMidi": 60.0
   },
   {
    "id": "pad_2",
    "slot": "pad",
-   "seconds": 8.564,
-   "rootMidi": 59.95
+   "seconds": 10.0,
+   "rootMidi": 60.0
   },
   {
    "id": "pad_3",
    "slot": "pad",
-   "seconds": 8.703,
-   "rootMidi": 59.9
+   "seconds": 10.0,
+   "rootMidi": 59.97
   },
   {
    "id": "arp_1",
    "slot": "arp",
-   "seconds": 1.841,
-   "rootMidi": 59.81
+   "seconds": 2.0,
+   "rootMidi": 59.72
   },
   {
    "id": "arp_2",
    "slot": "arp",
-   "seconds": 1.67,
-   "rootMidi": 59.87
+   "seconds": 2.0,
+   "rootMidi": 59.69
   },
   {
    "id": "arp_3",
    "slot": "arp",
-   "seconds": 1.875,
+   "seconds": 2.0,
    "rootMidi": 59.74
   },
   {
