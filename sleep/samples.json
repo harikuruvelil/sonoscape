@@ -1,0 +1,41 @@
+{
+ "piano": [
+  {
+   "file": "piano_1.mp3",
+   "rootMidi": 59.8,
+   "from": "calm_horizon/piano_1"
+  },
+  {
+   "file": "piano_2.mp3",
+   "rootMidi": 59.65,
+   "from": "kyoto_felt/piano_3"
+  },
+  {
+   "file": "piano_3.mp3",
+   "rootMidi": 47.99,
+   "from": "kyoto_felt/piano_2"
+  }
+ ],
+ "strings": [
+  {
+   "file": "strings_1.mp3",
+   "rootMidi": 60.09,
+   "from": "calm_horizon/viola_1"
+  },
+  {
+   "file": "strings_2.mp3",
+   "rootMidi": 60.1,
+   "from": "calm_horizon/viola_3"
+  },
+  {
+   "file": "strings_3.mp3",
+   "rootMidi": 59.89,
+   "from": "kyoto_felt/strings_2"
+  },
+  {
+   "file": "strings_4.mp3",
+   "rootMidi": 60.0,
+   "from": "kyoto_felt/strings_3"
+  }
+ ]
+}
