@@ -1,0 +1,226 @@
+{
+ "tileId": "cedar_guitar",
+ "name": "Cedar Guitar",
+ "baseBpm": 78,
+ "character": "Warm organic acoustic: fingerpicked nylon guitar, a soft acoustic bass guitar, cajon and hand percussion, shaker, soft strings underneath, a glockenspiel sparkle and wooden room air. Unforced, sunny, intimate.",
+ "slots": [
+  {
+   "id": "cajon",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "cajon_1",
+    "cajon_2",
+    "cajon_3"
+   ]
+  },
+  {
+   "id": "slap",
+   "kind": "snare",
+   "pitched": false,
+   "sounds": [
+    "slap_1",
+    "slap_2",
+    "slap_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2",
+    "shaker_3"
+   ]
+  },
+  {
+   "id": "nylon",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "nylon_1",
+    "nylon_2",
+    "nylon_3"
+   ],
+   "range": [
+    45,
+    79
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    38,
+    52
+   ]
+  },
+  {
+   "id": "strings",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "strings_1",
+    "strings_2"
+   ],
+   "range": [
+    50,
+    79
+   ]
+  },
+  {
+   "id": "glock",
+   "kind": "bell",
+   "pitched": true,
+   "sounds": [
+    "glock_1",
+    "glock_2",
+    "glock_3"
+   ],
+   "range": [
+    79,
+    96
+   ]
+  },
+  {
+   "id": "room",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "room_1",
+    "room_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "cajon_1",
+   "slot": "cajon",
+   "seconds": 0.9
+  },
+  {
+   "id": "cajon_2",
+   "slot": "cajon",
+   "seconds": 0.9
+  },
+  {
+   "id": "cajon_3",
+   "slot": "cajon",
+   "seconds": 0.9
+  },
+  {
+   "id": "slap_1",
+   "slot": "slap",
+   "seconds": 0.473
+  },
+  {
+   "id": "slap_2",
+   "slot": "slap",
+   "seconds": 0.548
+  },
+  {
+   "id": "slap_3",
+   "slot": "slap",
+   "seconds": 0.403
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_3",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "nylon_1",
+   "slot": "nylon",
+   "rootMidi": 60.19,
+   "seconds": 2.5
+  },
+  {
+   "id": "nylon_2",
+   "slot": "nylon",
+   "rootMidi": 60.14,
+   "seconds": 2.5
+  },
+  {
+   "id": "nylon_3",
+   "slot": "nylon",
+   "rootMidi": 60.31,
+   "seconds": 2.5
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "rootMidi": 48.01,
+   "seconds": 1.945
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "rootMidi": 48.03,
+   "seconds": 1.986
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "rootMidi": 48.03,
+   "seconds": 1.931
+  },
+  {
+   "id": "strings_1",
+   "slot": "strings",
+   "rootMidi": 60.09,
+   "seconds": 9.919
+  },
+  {
+   "id": "strings_2",
+   "slot": "strings",
+   "rootMidi": 60.08,
+   "seconds": 9.304
+  },
+  {
+   "id": "glock_1",
+   "slot": "glock",
+   "rootMidi": 96.04,
+   "seconds": 2.257
+  },
+  {
+   "id": "glock_2",
+   "slot": "glock",
+   "rootMidi": 96.05,
+   "seconds": 2.18
+  },
+  {
+   "id": "glock_3",
+   "slot": "glock",
+   "rootMidi": 96.08,
+   "seconds": 2.446
+  },
+  {
+   "id": "room_1",
+   "slot": "room",
+   "seconds": 20.0
+  },
+  {
+   "id": "room_2",
+   "slot": "room",
+   "seconds": 20.0
+  }
+ ]
+}

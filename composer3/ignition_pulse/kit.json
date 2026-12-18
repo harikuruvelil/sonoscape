@@ -1,0 +1,251 @@
+{
+ "tileId": "ignition_pulse",
+ "name": "Ignition Ramp",
+ "baseBpm": 80,
+ "character": "Uplifting wooden mallet polyrhythms: felt-mallet marimba and vibraphone patterns that interlock, a kalimba, a warm bass marimba, woodblock and shaker, a low frame-drum pulse and a soft warm wash. Bright, organic, gently energising.",
+ "slots": [
+  {
+   "id": "frame",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "frame_1",
+    "frame_2",
+    "frame_3"
+   ]
+  },
+  {
+   "id": "block",
+   "kind": "rim",
+   "pitched": false,
+   "sounds": [
+    "block_1",
+    "block_2",
+    "block_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2",
+    "shaker_3"
+   ]
+  },
+  {
+   "id": "marimba",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "marimba_1",
+    "marimba_2",
+    "marimba_3"
+   ],
+   "range": [
+    53,
+    84
+   ]
+  },
+  {
+   "id": "vibes",
+   "kind": "bell",
+   "pitched": true,
+   "sounds": [
+    "vibes_1",
+    "vibes_2",
+    "vibes_3"
+   ],
+   "range": [
+    57,
+    84
+   ]
+  },
+  {
+   "id": "kalimba",
+   "kind": "lead",
+   "pitched": true,
+   "sounds": [
+    "kalimba_1",
+    "kalimba_2"
+   ],
+   "range": [
+    62,
+    84
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2"
+   ],
+   "range": [
+    40,
+    55
+   ]
+  },
+  {
+   "id": "wash",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "wash_1",
+    "wash_2",
+    "wash_3"
+   ],
+   "range": [
+    50,
+    76
+   ]
+  },
+  {
+   "id": "air",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "air_1",
+    "air_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "frame_1",
+   "slot": "frame",
+   "seconds": 0.858
+  },
+  {
+   "id": "frame_2",
+   "slot": "frame",
+   "seconds": 0.891
+  },
+  {
+   "id": "frame_3",
+   "slot": "frame",
+   "seconds": 0.9
+  },
+  {
+   "id": "block_1",
+   "slot": "block",
+   "seconds": 0.5
+  },
+  {
+   "id": "block_2",
+   "slot": "block",
+   "seconds": 0.5
+  },
+  {
+   "id": "block_3",
+   "slot": "block",
+   "seconds": 0.5
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.361
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.408
+  },
+  {
+   "id": "shaker_3",
+   "slot": "shaker",
+   "seconds": 0.39
+  },
+  {
+   "id": "marimba_1",
+   "slot": "marimba",
+   "rootMidi": 60.11,
+   "seconds": 1.563
+  },
+  {
+   "id": "marimba_2",
+   "slot": "marimba",
+   "rootMidi": 60.12,
+   "seconds": 1.455
+  },
+  {
+   "id": "marimba_3",
+   "slot": "marimba",
+   "rootMidi": 60.14,
+   "seconds": 1.457
+  },
+  {
+   "id": "vibes_1",
+   "slot": "vibes",
+   "rootMidi": 60.04,
+   "seconds": 2.205
+  },
+  {
+   "id": "vibes_2",
+   "slot": "vibes",
+   "rootMidi": 60.06,
+   "seconds": 2.651
+  },
+  {
+   "id": "vibes_3",
+   "slot": "vibes",
+   "rootMidi": 60.07,
+   "seconds": 2.695
+  },
+  {
+   "id": "kalimba_1",
+   "slot": "kalimba",
+   "rootMidi": 71.22,
+   "seconds": 1.742
+  },
+  {
+   "id": "kalimba_2",
+   "slot": "kalimba",
+   "rootMidi": 71.11,
+   "seconds": 1.724
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "rootMidi": 48.1,
+   "seconds": 1.886
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "rootMidi": 48.23,
+   "seconds": 1.804
+  },
+  {
+   "id": "wash_1",
+   "slot": "wash",
+   "rootMidi": 60.07,
+   "seconds": 9.973
+  },
+  {
+   "id": "wash_2",
+   "slot": "wash",
+   "rootMidi": 60.08,
+   "seconds": 9.965
+  },
+  {
+   "id": "wash_3",
+   "slot": "wash",
+   "rootMidi": 60.09,
+   "seconds": 9.88
+  },
+  {
+   "id": "air_1",
+   "slot": "air",
+   "seconds": 20.0
+  },
+  {
+   "id": "air_2",
+   "slot": "air",
+   "seconds": 20.0
+  }
+ ]
+}

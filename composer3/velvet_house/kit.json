@@ -1,0 +1,277 @@
+{
+ "tileId": "velvet_house",
+ "name": "Velvet House",
+ "baseBpm": 120,
+ "character": "Warm jazz-inflected deep house: round kick, soft clap, airy hats, a Fender Rhodes playing extended chords (9ths, 11ths), a Juno pad underneath, a round plucky deep-house bass, soft synth plucks and vinyl warmth. Smooth, soulful, late-night.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2",
+    "kick_3"
+   ]
+  },
+  {
+   "id": "clap",
+   "kind": "clap",
+   "pitched": false,
+   "sounds": [
+    "clap_1",
+    "clap_2",
+    "clap_3"
+   ]
+  },
+  {
+   "id": "hat",
+   "kind": "hat",
+   "pitched": false,
+   "sounds": [
+    "hat_1",
+    "hat_2",
+    "hat_3"
+   ]
+  },
+  {
+   "id": "ohat",
+   "kind": "open_hat",
+   "pitched": false,
+   "sounds": [
+    "ohat_1",
+    "ohat_2",
+    "ohat_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    31,
+    50
+   ]
+  },
+  {
+   "id": "rhodes",
+   "kind": "keys",
+   "pitched": true,
+   "sounds": [
+    "rhodes_1",
+    "rhodes_2",
+    "rhodes_3"
+   ],
+   "range": [
+    50,
+    79
+   ]
+  },
+  {
+   "id": "pad",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "pad_1",
+    "pad_2",
+    "pad_3"
+   ],
+   "range": [
+    50,
+    76
+   ]
+  },
+  {
+   "id": "pluck",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "pluck_1",
+    "pluck_2",
+    "pluck_3"
+   ],
+   "range": [
+    60,
+    84
+   ]
+  },
+  {
+   "id": "vinyl",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "vinyl_1",
+    "vinyl_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.578
+  },
+  {
+   "id": "kick_3",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "clap_1",
+   "slot": "clap",
+   "seconds": 0.8
+  },
+  {
+   "id": "clap_2",
+   "slot": "clap",
+   "seconds": 0.8
+  },
+  {
+   "id": "clap_3",
+   "slot": "clap",
+   "seconds": 0.8
+  },
+  {
+   "id": "hat_1",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_2",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_3",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "ohat_1",
+   "slot": "ohat",
+   "seconds": 1.0
+  },
+  {
+   "id": "ohat_2",
+   "slot": "ohat",
+   "seconds": 0.952
+  },
+  {
+   "id": "ohat_3",
+   "slot": "ohat",
+   "seconds": 1.0
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "rootMidi": 35.95,
+   "seconds": 2.0
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "rootMidi": 36.0,
+   "seconds": 2.0
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "rootMidi": 35.99,
+   "seconds": 2.0
+  },
+  {
+   "id": "rhodes_1",
+   "slot": "rhodes",
+   "rootMidi": 60.0,
+   "seconds": 3.0
+  },
+  {
+   "id": "rhodes_2",
+   "slot": "rhodes",
+   "rootMidi": 59.99,
+   "seconds": 3.0
+  },
+  {
+   "id": "rhodes_3",
+   "slot": "rhodes",
+   "rootMidi": 59.97,
+   "seconds": 3.0
+  },
+  {
+   "id": "pad_1",
+   "slot": "pad",
+   "rootMidi": 60.0,
+   "seconds": 8.458
+  },
+  {
+   "id": "pad_2",
+   "slot": "pad",
+   "rootMidi": 60.0,
+   "seconds": 8.374
+  },
+  {
+   "id": "pad_3",
+   "slot": "pad",
+   "rootMidi": 59.99,
+   "seconds": 8.295
+  },
+  {
+   "id": "pluck_1",
+   "slot": "pluck",
+   "rootMidi": 59.97,
+   "seconds": 1.819
+  },
+  {
+   "id": "pluck_2",
+   "slot": "pluck",
+   "rootMidi": 59.91,
+   "seconds": 2.0
+  },
+  {
+   "id": "pluck_3",
+   "slot": "pluck",
+   "rootMidi": 59.88,
+   "seconds": 1.647
+  },
+  {
+   "id": "vinyl_1",
+   "slot": "vinyl",
+   "seconds": 20.0
+  },
+  {
+   "id": "vinyl_2",
+   "slot": "vinyl",
+   "seconds": 20.0
+  }
+ ]
+}

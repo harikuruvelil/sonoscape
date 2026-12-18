@@ -1,0 +1,226 @@
+{
+ "tileId": "calm_horizon",
+ "name": "Quiet Horizon",
+ "baseBpm": 60,
+ "character": "Unhurried chamber ambient by the sea: long bowed cello lines, soft viola and string swells, a sparse soft piano, a deep contrabass, a singing bowl, a very soft frame-drum heartbeat at most, and slow coastal swells. Breathing, open, calm.",
+ "slots": [
+  {
+   "id": "heart",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "heart_1",
+    "heart_2",
+    "heart_3"
+   ]
+  },
+  {
+   "id": "cello",
+   "kind": "lead",
+   "pitched": true,
+   "sounds": [
+    "cello_1",
+    "cello_2"
+   ],
+   "range": [
+    36,
+    62
+   ]
+  },
+  {
+   "id": "cello_hi",
+   "kind": "lead",
+   "pitched": true,
+   "sounds": [
+    "cello_hi_1",
+    "cello_hi_2"
+   ],
+   "range": [
+    52,
+    72
+   ]
+  },
+  {
+   "id": "viola",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "viola_1",
+    "viola_2",
+    "viola_3"
+   ],
+   "range": [
+    50,
+    76
+   ]
+  },
+  {
+   "id": "piano",
+   "kind": "keys",
+   "pitched": true,
+   "sounds": [
+    "piano_1",
+    "piano_2",
+    "piano_3"
+   ],
+   "range": [
+    48,
+    84
+   ]
+  },
+  {
+   "id": "contra",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "contra_1",
+    "contra_2"
+   ],
+   "range": [
+    28,
+    48
+   ]
+  },
+  {
+   "id": "bowl",
+   "kind": "bell",
+   "pitched": true,
+   "sounds": [
+    "bowl_1",
+    "bowl_2",
+    "bowl_3"
+   ],
+   "range": [
+    55,
+    74
+   ]
+  },
+  {
+   "id": "swell",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "swell_1",
+    "swell_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "heart_1",
+   "slot": "heart",
+   "seconds": 0.9
+  },
+  {
+   "id": "heart_2",
+   "slot": "heart",
+   "seconds": 0.746
+  },
+  {
+   "id": "heart_3",
+   "slot": "heart",
+   "seconds": 0.648
+  },
+  {
+   "id": "cello_1",
+   "slot": "cello",
+   "rootMidi": 48.07,
+   "seconds": 4.0
+  },
+  {
+   "id": "cello_2",
+   "slot": "cello",
+   "rootMidi": 48.03,
+   "seconds": 4.0
+  },
+  {
+   "id": "cello_hi_1",
+   "slot": "cello_hi",
+   "rootMidi": 59.99,
+   "seconds": 4.0
+  },
+  {
+   "id": "cello_hi_2",
+   "slot": "cello_hi",
+   "rootMidi": 59.87,
+   "seconds": 4.0
+  },
+  {
+   "id": "viola_1",
+   "slot": "viola",
+   "rootMidi": 60.09,
+   "seconds": 9.835
+  },
+  {
+   "id": "viola_2",
+   "slot": "viola",
+   "rootMidi": 59.9,
+   "seconds": 9.501
+  },
+  {
+   "id": "viola_3",
+   "slot": "viola",
+   "rootMidi": 60.1,
+   "seconds": 9.586
+  },
+  {
+   "id": "piano_1",
+   "slot": "piano",
+   "rootMidi": 59.8,
+   "seconds": 3.0
+  },
+  {
+   "id": "piano_2",
+   "slot": "piano",
+   "rootMidi": 59.78,
+   "seconds": 3.0
+  },
+  {
+   "id": "piano_3",
+   "slot": "piano",
+   "rootMidi": 59.82,
+   "seconds": 3.0
+  },
+  {
+   "id": "contra_1",
+   "slot": "contra",
+   "rootMidi": 36.01,
+   "seconds": 2.0
+  },
+  {
+   "id": "contra_2",
+   "slot": "contra",
+   "rootMidi": 36.05,
+   "seconds": 2.0
+  },
+  {
+   "id": "bowl_1",
+   "slot": "bowl",
+   "rootMidi": 60.16,
+   "seconds": 4.0
+  },
+  {
+   "id": "bowl_2",
+   "slot": "bowl",
+   "rootMidi": 60.77,
+   "seconds": 4.0
+  },
+  {
+   "id": "bowl_3",
+   "slot": "bowl",
+   "rootMidi": 60.0,
+   "seconds": 4.0
+  },
+  {
+   "id": "swell_1",
+   "slot": "swell",
+   "seconds": 20.0
+  },
+  {
+   "id": "swell_2",
+   "slot": "swell",
+   "seconds": 20.0
+  }
+ ]
+}

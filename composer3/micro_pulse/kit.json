@@ -1,0 +1,231 @@
+{
+ "tileId": "micro_pulse",
+ "name": "Micro Pulse",
+ "baseBpm": 124,
+ "character": "Crisp minimal microhouse: tight short kick, tiny clicks and rimshots, precise small hats, wooden blips, a rubbery short bass, rippling dub synth blips with echoes and a thin airy pad. Detailed, light, rolling, hypnotic.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2",
+    "kick_3"
+   ]
+  },
+  {
+   "id": "click",
+   "kind": "rim",
+   "pitched": false,
+   "sounds": [
+    "click_1",
+    "click_2"
+   ]
+  },
+  {
+   "id": "hat",
+   "kind": "hat",
+   "pitched": false,
+   "sounds": [
+    "hat_1",
+    "hat_2",
+    "hat_3"
+   ]
+  },
+  {
+   "id": "blip",
+   "kind": "perc",
+   "pitched": false,
+   "sounds": [
+    "blip_1",
+    "blip_2",
+    "blip_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2",
+    "shaker_3"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    31,
+    50
+   ]
+  },
+  {
+   "id": "blipsynth",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "blipsynth_1",
+    "blipsynth_2"
+   ],
+   "range": [
+    55,
+    81
+   ]
+  },
+  {
+   "id": "pad",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "pad_1",
+    "pad_2"
+   ],
+   "range": [
+    52,
+    76
+   ]
+  },
+  {
+   "id": "air",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "air_1",
+    "air_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.298
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.379
+  },
+  {
+   "id": "kick_3",
+   "slot": "kick",
+   "seconds": 0.294
+  },
+  {
+   "id": "click_1",
+   "slot": "click",
+   "seconds": 0.087
+  },
+  {
+   "id": "click_2",
+   "slot": "click",
+   "seconds": 0.163
+  },
+  {
+   "id": "hat_1",
+   "slot": "hat",
+   "seconds": 0.09
+  },
+  {
+   "id": "hat_2",
+   "slot": "hat",
+   "seconds": 0.175
+  },
+  {
+   "id": "hat_3",
+   "slot": "hat",
+   "seconds": 0.202
+  },
+  {
+   "id": "blip_1",
+   "slot": "blip",
+   "seconds": 0.8
+  },
+  {
+   "id": "blip_2",
+   "slot": "blip",
+   "seconds": 0.8
+  },
+  {
+   "id": "blip_3",
+   "slot": "blip",
+   "seconds": 0.8
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_3",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "rootMidi": 35.98,
+   "seconds": 1.971
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "rootMidi": 36.02,
+   "seconds": 1.898
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "rootMidi": 36.06,
+   "seconds": 1.825
+  },
+  {
+   "id": "blipsynth_1",
+   "slot": "blipsynth",
+   "rootMidi": 60.01,
+   "seconds": 1.84
+  },
+  {
+   "id": "blipsynth_2",
+   "slot": "blipsynth",
+   "rootMidi": 60.03,
+   "seconds": 1.595
+  },
+  {
+   "id": "pad_1",
+   "slot": "pad",
+   "rootMidi": 59.98,
+   "seconds": 8.042
+  },
+  {
+   "id": "pad_2",
+   "slot": "pad",
+   "rootMidi": 60.01,
+   "seconds": 8.392
+  },
+  {
+   "id": "air_1",
+   "slot": "air",
+   "seconds": 20.0
+  },
+  {
+   "id": "air_2",
+   "slot": "air",
+   "seconds": 20.0
+  }
+ ]
+}

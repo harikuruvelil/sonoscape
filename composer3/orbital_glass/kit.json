@@ -1,0 +1,258 @@
+{
+ "tileId": "orbital_glass",
+ "name": "Orbital Glass",
+ "baseBpm": 68,
+ "character": "Spacious ambient synth: shimmering Lydian pad chords, luminous glass-harp and crystal bell cascades, a deep sub, soft glass taps and a felt thud instead of a hard kick. Weightless, wide, luminous.",
+ "slots": [
+  {
+   "id": "thud",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "thud_1",
+    "thud_2",
+    "thud_3"
+   ]
+  },
+  {
+   "id": "tap",
+   "kind": "perc",
+   "pitched": false,
+   "sounds": [
+    "tap_1",
+    "tap_2",
+    "tap_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2",
+    "shaker_3"
+   ]
+  },
+  {
+   "id": "sub",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "sub_1",
+    "sub_2",
+    "sub_3"
+   ],
+   "range": [
+    31,
+    50
+   ]
+  },
+  {
+   "id": "pad",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "pad_1",
+    "pad_2",
+    "pad_3"
+   ],
+   "range": [
+    48,
+    79
+   ]
+  },
+  {
+   "id": "glass",
+   "kind": "lead",
+   "pitched": true,
+   "sounds": [
+    "glass_1",
+    "glass_2",
+    "glass_3"
+   ],
+   "range": [
+    62,
+    88
+   ]
+  },
+  {
+   "id": "bell",
+   "kind": "bell",
+   "pitched": true,
+   "sounds": [
+    "bell_1",
+    "bell_2"
+   ],
+   "range": [
+    64,
+    91
+   ]
+  },
+  {
+   "id": "keys",
+   "kind": "keys",
+   "pitched": true,
+   "sounds": [
+    "keys_1",
+    "keys_2",
+    "keys_3"
+   ],
+   "range": [
+    50,
+    79
+   ]
+  },
+  {
+   "id": "shimmer",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "shimmer_1",
+    "shimmer_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "thud_1",
+   "slot": "thud",
+   "seconds": 0.9
+  },
+  {
+   "id": "thud_2",
+   "slot": "thud",
+   "seconds": 0.9
+  },
+  {
+   "id": "thud_3",
+   "slot": "thud",
+   "seconds": 0.871
+  },
+  {
+   "id": "tap_1",
+   "slot": "tap",
+   "seconds": 0.8
+  },
+  {
+   "id": "tap_2",
+   "slot": "tap",
+   "seconds": 0.8
+  },
+  {
+   "id": "tap_3",
+   "slot": "tap",
+   "seconds": 0.8
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_3",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "sub_1",
+   "slot": "sub",
+   "rootMidi": 35.98,
+   "seconds": 2.0
+  },
+  {
+   "id": "sub_2",
+   "slot": "sub",
+   "rootMidi": 35.98,
+   "seconds": 2.0
+  },
+  {
+   "id": "sub_3",
+   "slot": "sub",
+   "rootMidi": 36.04,
+   "seconds": 2.0
+  },
+  {
+   "id": "pad_1",
+   "slot": "pad",
+   "rootMidi": 60.0,
+   "seconds": 8.386
+  },
+  {
+   "id": "pad_2",
+   "slot": "pad",
+   "rootMidi": 60.0,
+   "seconds": 8.077
+  },
+  {
+   "id": "pad_3",
+   "slot": "pad",
+   "rootMidi": 59.99,
+   "seconds": 7.88
+  },
+  {
+   "id": "glass_1",
+   "slot": "glass",
+   "rootMidi": 72.0,
+   "seconds": 2.757
+  },
+  {
+   "id": "glass_2",
+   "slot": "glass",
+   "rootMidi": 72.02,
+   "seconds": 3.467
+  },
+  {
+   "id": "glass_3",
+   "slot": "glass",
+   "rootMidi": 72.02,
+   "seconds": 3.467
+  },
+  {
+   "id": "bell_1",
+   "slot": "bell",
+   "rootMidi": 72.01,
+   "seconds": 2.393
+  },
+  {
+   "id": "bell_2",
+   "slot": "bell",
+   "rootMidi": 72.01,
+   "seconds": 2.393
+  },
+  {
+   "id": "keys_1",
+   "slot": "keys",
+   "rootMidi": 59.97,
+   "seconds": 3.0
+  },
+  {
+   "id": "keys_2",
+   "slot": "keys",
+   "rootMidi": 59.97,
+   "seconds": 3.0
+  },
+  {
+   "id": "keys_3",
+   "slot": "keys",
+   "rootMidi": 59.99,
+   "seconds": 3.0
+  },
+  {
+   "id": "shimmer_1",
+   "slot": "shimmer",
+   "seconds": 20.0
+  },
+  {
+   "id": "shimmer_2",
+   "slot": "shimmer",
+   "seconds": 20.0
+  }
+ ]
+}

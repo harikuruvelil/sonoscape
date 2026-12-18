@@ -1,0 +1,245 @@
+{
+ "tileId": "kinetic_flow",
+ "name": "Kinetic Flow",
+ "baseBpm": 112,
+ "character": "Minimal deep-focus electronica: punchy but soft electronic kick, tight clap, precise hats, a rolling analog bass pulse in 16ths, a sequenced analog arpeggio, a clean FM bell and a cool pad. Driving forward motion without aggression.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2"
+   ]
+  },
+  {
+   "id": "clap",
+   "kind": "clap",
+   "pitched": false,
+   "sounds": [
+    "clap_1",
+    "clap_2",
+    "clap_3"
+   ]
+  },
+  {
+   "id": "hat",
+   "kind": "hat",
+   "pitched": false,
+   "sounds": [
+    "hat_1",
+    "hat_2",
+    "hat_3"
+   ]
+  },
+  {
+   "id": "tom",
+   "kind": "perc",
+   "pitched": false,
+   "sounds": [
+    "tom_1",
+    "tom_2",
+    "tom_3"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    31,
+    52
+   ]
+  },
+  {
+   "id": "arp",
+   "kind": "pluck",
+   "pitched": true,
+   "sounds": [
+    "arp_1",
+    "arp_2",
+    "arp_3"
+   ],
+   "range": [
+    55,
+    84
+   ]
+  },
+  {
+   "id": "bell",
+   "kind": "bell",
+   "pitched": true,
+   "sounds": [
+    "bell_1",
+    "bell_2",
+    "bell_3"
+   ],
+   "range": [
+    60,
+    88
+   ]
+  },
+  {
+   "id": "pad",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "pad_1",
+    "pad_2"
+   ],
+   "range": [
+    50,
+    76
+   ]
+  },
+  {
+   "id": "air",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "air_1",
+    "air_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.461
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.607
+  },
+  {
+   "id": "clap_1",
+   "slot": "clap",
+   "seconds": 0.8
+  },
+  {
+   "id": "clap_2",
+   "slot": "clap",
+   "seconds": 0.8
+  },
+  {
+   "id": "clap_3",
+   "slot": "clap",
+   "seconds": 0.8
+  },
+  {
+   "id": "hat_1",
+   "slot": "hat",
+   "seconds": 0.129
+  },
+  {
+   "id": "hat_2",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_3",
+   "slot": "hat",
+   "seconds": 0.084
+  },
+  {
+   "id": "tom_1",
+   "slot": "tom",
+   "seconds": 0.8
+  },
+  {
+   "id": "tom_2",
+   "slot": "tom",
+   "seconds": 0.8
+  },
+  {
+   "id": "tom_3",
+   "slot": "tom",
+   "seconds": 0.8
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "rootMidi": 35.99,
+   "seconds": 1.939
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "rootMidi": 36.01,
+   "seconds": 1.993
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "rootMidi": 36.03,
+   "seconds": 1.872
+  },
+  {
+   "id": "arp_1",
+   "slot": "arp",
+   "rootMidi": 59.91,
+   "seconds": 1.986
+  },
+  {
+   "id": "arp_2",
+   "slot": "arp",
+   "rootMidi": 59.87,
+   "seconds": 1.991
+  },
+  {
+   "id": "arp_3",
+   "slot": "arp",
+   "rootMidi": 59.88,
+   "seconds": 1.746
+  },
+  {
+   "id": "bell_1",
+   "slot": "bell",
+   "rootMidi": 60.0,
+   "seconds": 2.368
+  },
+  {
+   "id": "bell_2",
+   "slot": "bell",
+   "rootMidi": 60.01,
+   "seconds": 2.63
+  },
+  {
+   "id": "bell_3",
+   "slot": "bell",
+   "rootMidi": 59.99,
+   "seconds": 2.181
+  },
+  {
+   "id": "pad_1",
+   "slot": "pad",
+   "rootMidi": 59.99,
+   "seconds": 8.427
+  },
+  {
+   "id": "pad_2",
+   "slot": "pad",
+   "rootMidi": 59.99,
+   "seconds": 8.386
+  },
+  {
+   "id": "air_1",
+   "slot": "air",
+   "seconds": 20.0
+  },
+  {
+   "id": "air_2",
+   "slot": "air",
+   "seconds": 20.0
+  }
+ ]
+}

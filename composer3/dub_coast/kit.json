@@ -1,0 +1,238 @@
+{
+ "tileId": "dub_coast",
+ "name": "Coast Dub",
+ "baseBpm": 122,
+ "character": "Restrained deep dub house: soft deep kick, rimshot with a short dub echo, filtered chord stabs that sit back in the mix, a round sub bass, glassy microhouse ticks and sea-air atmosphere. Spacious, hypnotic, never busy.",
+ "slots": [
+  {
+   "id": "kick",
+   "kind": "kick",
+   "pitched": false,
+   "sounds": [
+    "kick_1",
+    "kick_2",
+    "kick_3"
+   ]
+  },
+  {
+   "id": "rim",
+   "kind": "rim",
+   "pitched": false,
+   "sounds": [
+    "rim_1",
+    "rim_2"
+   ]
+  },
+  {
+   "id": "hat",
+   "kind": "hat",
+   "pitched": false,
+   "sounds": [
+    "hat_1",
+    "hat_2",
+    "hat_3"
+   ]
+  },
+  {
+   "id": "shaker",
+   "kind": "shaker",
+   "pitched": false,
+   "sounds": [
+    "shaker_1",
+    "shaker_2",
+    "shaker_3"
+   ]
+  },
+  {
+   "id": "tick",
+   "kind": "perc",
+   "pitched": false,
+   "sounds": [
+    "tick_1",
+    "tick_2",
+    "tick_3"
+   ]
+  },
+  {
+   "id": "bass",
+   "kind": "bass",
+   "pitched": true,
+   "sounds": [
+    "bass_1",
+    "bass_2",
+    "bass_3"
+   ],
+   "range": [
+    31,
+    50
+   ]
+  },
+  {
+   "id": "stab",
+   "kind": "keys",
+   "pitched": true,
+   "sounds": [
+    "stab_1",
+    "stab_2",
+    "stab_3"
+   ],
+   "range": [
+    53,
+    74
+   ]
+  },
+  {
+   "id": "pad",
+   "kind": "pad",
+   "pitched": true,
+   "sounds": [
+    "pad_1",
+    "pad_2"
+   ],
+   "range": [
+    48,
+    74
+   ]
+  },
+  {
+   "id": "air",
+   "kind": "texture",
+   "pitched": false,
+   "sounds": [
+    "air_1",
+    "air_2"
+   ],
+   "loop": true
+  }
+ ],
+ "sounds": [
+  {
+   "id": "kick_1",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "kick_2",
+   "slot": "kick",
+   "seconds": 0.9
+  },
+  {
+   "id": "kick_3",
+   "slot": "kick",
+   "seconds": 0.809
+  },
+  {
+   "id": "rim_1",
+   "slot": "rim",
+   "seconds": 0.5
+  },
+  {
+   "id": "rim_2",
+   "slot": "rim",
+   "seconds": 0.5
+  },
+  {
+   "id": "hat_1",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_2",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "hat_3",
+   "slot": "hat",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_1",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_2",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "shaker_3",
+   "slot": "shaker",
+   "seconds": 0.45
+  },
+  {
+   "id": "tick_1",
+   "slot": "tick",
+   "seconds": 0.8
+  },
+  {
+   "id": "tick_2",
+   "slot": "tick",
+   "seconds": 0.8
+  },
+  {
+   "id": "tick_3",
+   "slot": "tick",
+   "seconds": 0.8
+  },
+  {
+   "id": "bass_1",
+   "slot": "bass",
+   "rootMidi": 36.0,
+   "seconds": 2.0
+  },
+  {
+   "id": "bass_2",
+   "slot": "bass",
+   "rootMidi": 35.96,
+   "seconds": 2.0
+  },
+  {
+   "id": "bass_3",
+   "slot": "bass",
+   "rootMidi": 35.97,
+   "seconds": 2.0
+  },
+  {
+   "id": "stab_1",
+   "slot": "stab",
+   "rootMidi": 60.0,
+   "seconds": 1.989
+  },
+  {
+   "id": "stab_2",
+   "slot": "stab",
+   "rootMidi": 60.0,
+   "seconds": 2.0
+  },
+  {
+   "id": "stab_3",
+   "slot": "stab",
+   "rootMidi": 60.0,
+   "seconds": 2.0
+  },
+  {
+   "id": "pad_1",
+   "slot": "pad",
+   "rootMidi": 48.01,
+   "seconds": 8.33
+  },
+  {
+   "id": "pad_2",
+   "slot": "pad",
+   "rootMidi": 59.96,
+   "seconds": 8.028
+  },
+  {
+   "id": "air_1",
+   "slot": "air",
+   "seconds": 20.0
+  },
+  {
+   "id": "air_2",
+   "slot": "air",
+   "seconds": 20.0
+  }
+ ]
+}
